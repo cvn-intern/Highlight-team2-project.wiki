@@ -64,4 +64,5 @@ When one round of the game finishes
 
 # <a name="_page2_x72.00_y204.44"></a>Internal specification 
 # <a name="_page2_x72.00_y265.43"></a>Extent of the impact 
+Screen playing game
 # <a name="_page2_x72.00_y332.42"></a>Restriction
