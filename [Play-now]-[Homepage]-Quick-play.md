@@ -28,9 +28,12 @@ The below terms are used in this specifications:
 
 ## **Play now**
 
+
+
+
 |**Site position**|Home|
 | - | - |
-|**Screen**|<p>![image1](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/e0fa5c3c-c914-482c-9489-a79db0c9b23a)</p><p>Avatar select popup</p>|
+|**Screen**|<p>**Home page screen**</p><p>![image1](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/0c0df2f8-9edb-495e-8906-e541cdab9658)</p><p>**Avatar select popup**</p><p>![image2](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/4c849b0a-4b44-4eca-b670-36668700da5e)</p>|
 |**Word management**||
 ### **Summary**
 
