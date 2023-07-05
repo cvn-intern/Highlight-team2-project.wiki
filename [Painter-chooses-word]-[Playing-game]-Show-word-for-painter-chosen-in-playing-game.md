@@ -74,4 +74,6 @@ Note:
 
 # <a name="_page2_x72.00_y645.12"></a>Internal specification
 
-# <a name="_page3_x72.00_y72.00"></a>Extent of the impact <a name="_page3_x72.00_y118.99"></a>Restriction
+# <a name="_page3_x72.00_y72.00"></a>Extent of the impact 
+Screen playing game
+# <a name="_page3_x72.00_y118.99"></a>Restriction
