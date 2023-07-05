@@ -58,7 +58,7 @@ When one round of the game finishes
 - Item-2 shows the answer of the current round.
 - Item-3 shows the number of players who hit the answer correctly on total players in the room.
 - Item-4 will run when the screen is changed. When item-4 runs out, it will go to the next round.
-- Item-5 shows text to inform that nobody in the room hit the answer in the current round.
+- Item-5 default don't show. When round finish, if nobody hits the answer, it will be showed the content "Nobody hit the answer :(".
 
 ## <a name="_page2_x72.00_y159.28"></a>**Error**
 
