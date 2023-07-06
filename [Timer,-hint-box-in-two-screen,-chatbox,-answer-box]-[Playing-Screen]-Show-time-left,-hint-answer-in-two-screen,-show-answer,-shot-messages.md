@@ -1,4 +1,4 @@
-[Timer, hints box in two screen, chatbox, answers box] [Playing Screen] Show time left, hint answer in two screen, show answer, shot messages 
+# [Timer, hints box in two screen, chatbox, answers box] [Playing Screen] Show time left, hint answer in two screen, show answer, shot messages 
 
 * [Specification ](#_page0_x69.00_y372.68)
 
