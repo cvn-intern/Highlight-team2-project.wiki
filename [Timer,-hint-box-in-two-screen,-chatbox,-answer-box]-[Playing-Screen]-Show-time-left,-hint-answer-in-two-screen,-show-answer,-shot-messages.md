@@ -2,17 +2,17 @@
 
 - [Specification ](#_page0_x69.00_y372.68)
 
-  - [**Term** ](#_page1_x69.00_y72.68)
+  - [Term ](#_page1_x69.00_y72.68)
 
-  - [**Show time left, show hints, chat, make answer** ](#_page2_x69.00_y72.68)
+  - [Show time left, show hints, chat, make answer ](#_page2_x69.00_y72.68)
 
-    - [**Summary** ](#_page3_x69.00_y72.68)
+    - [Summary ](#_page3_x69.00_y72.68)
 
-    - [**Item descriptions** ](#_page3_x69.00_y167.68)
+    - [Item descriptions ](#_page3_x69.00_y167.68)
 
-    - [**Operations** ](#_page3_x69.00_y526.68)
+    - [Operations ](#_page3_x69.00_y526.68)
 
-  - [**Error** ](#_page4_x69.00_y268.68)
+  - [Error ](#_page4_x69.00_y268.68)
 
 - [Internal specification ](#_page4_x69.00_y313.68)
 
