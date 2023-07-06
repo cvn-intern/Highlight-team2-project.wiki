@@ -53,9 +53,7 @@ The below terms are used in this specifications:
 ## <a name="_page3_x69.00_y72.68"></a>**Summary** 
 
 - The timer shows how much time left in this playing session 
-- The hints box show the words drawer need to draw at drawer screen and hints at 
-
-chooser screen. 
+- The hints box show the words drawer need to draw at drawer screen and hints at chooser screen. 
 
 - The chatbox allow you to chat with others, it shows some other info also. 
 - The answers box allow you to make your answers. 
@@ -64,7 +62,7 @@ chooser screen.
 
 - Item-1: The timer 
 - Item-2: The hints box at drawer screen. This box has the word user have to draw and two buttons (Item-16 and Item-17). 
-  - Item-3: The hints box at choosers screen. This box has the hinted characters that drawer wants  to hint the choosers 
+- Item-3: The hints box at choosers screen. This box has the hinted characters that drawer wants  to hint the choosers 
 - Item-4: The chat box 
 - Item-5: The answers box 
 - Item-6: The wrong answer 
