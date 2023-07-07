@@ -59,8 +59,8 @@ If the time for your turn has expired, System will inform and assign for another
 - When item-3 is clicked, item-2 will be chosen to illustrate in the round and the screen will show a paint tool for the painter.
 - When item-8 is clicked, item-7 will be chosen to illustrate in the round and the screen will show a paint tool for the painter.
 - Item-4 will run when the new screen shows.
-  - screen “NEW TURN”. If the item-4 in this screen runs out, It will show the screen “INACTIVE”.
-  - screen “INACTIVE”. If the item-4 in this screen runs out, It will show the screen “NEW TURN”.
+  - screen “NEW TURN”. If the item-4 in this screen runs out, It will show the drawing board.
+  - screen “INACTIVE”. If the item-4 in this screen runs out, It will show the screen “NEW TURN” for normal players and "IT'S YOUR TURN" for painter.
   - screen “IT’S YOUR TURN” (only show with painter). If the item-4 in this screen runs out, It will show the screen “INACTIVE”.
 - Item-5 show nickname of user who chooses to become a painter
 - Item-6 shows the avatar of the painter.
