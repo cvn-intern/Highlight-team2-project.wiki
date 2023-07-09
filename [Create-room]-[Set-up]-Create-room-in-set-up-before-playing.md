@@ -35,7 +35,7 @@ The below terms are used in this specifications:
 | Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/4dcebf8b-2383-49f5-9180-99b7914c4eec" width="300" align="middle"> <br> <hr> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/24ffab5f-1d69-4166-85d6-43348ec164c6" width="300" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/31149c09-dae0-44a9-8c38-e6846d3073d5" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/ea31cf98-a295-4f9a-a559-4f401121d3c5" width="700" align="middle"> <br> <hr> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/4c79e6fd-930c-4b91-b374-149074fdb2ed" width="800" align="middle"> |
 
 
-## Summary
+### Summary
 When users create a room, they can create a space to play games for everyone and according to the theme, number of people, time, score, and display options (private or public) they want.
 
 ### Item descriptions
