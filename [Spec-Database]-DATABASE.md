@@ -41,7 +41,7 @@ The diagram of my designed database:
 |max\_player|integer|the maximum player in one room can join|
 |level|integer|level of difficulty. (0: easy, 1: medium, 2: hard)|
 |host (Foreign key)|integer|unique identifier who creates this room.|
-|topic (Foreign key)|string|unique identifier which the host chose|
+|theme(Foreign key)|integer|unique identifier which the host chose|
 |number\_of\_round|integer|the number of rounds will play in this room.|
 |time\_per\_round|integer|the time for each round|
 |language (Foreign key)|string|the main language will apply in this room.|
