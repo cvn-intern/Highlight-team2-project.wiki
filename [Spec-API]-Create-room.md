@@ -36,7 +36,21 @@ This API is used to create a new room
 
         "success": true,
 
-        "message": "You have created a new room successfully"
+        "message": "You have created a new room successfully",
+
+        "data": {
+            "id": "123456775432",
+            "max_player": "levanteo@gmail.com",
+            "host": "Le Van Teo",
+            "theme": "123",
+            "time_per_round": 60,
+            "thumbnail": "https://cdn.discordapp.com/attachments/3271y48i12723184",
+            "language": "english",
+            "visibility": false,
+            "code_room": "#$%#$FD234",
+        }
+
+
 
     }
 ```
