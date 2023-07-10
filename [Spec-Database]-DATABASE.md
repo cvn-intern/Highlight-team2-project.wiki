@@ -25,7 +25,7 @@ The database has 7 tables:
 The diagram of my designed database:
 
 
-![Untitled Diagram drawio](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/b6f8ba89-4043-450c-89a1-5e44d108d840)
+![Untitled Diagram drawio (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/6c8cb588-22b1-42b7-8b73-04e79c2b90db)
 
 
 
