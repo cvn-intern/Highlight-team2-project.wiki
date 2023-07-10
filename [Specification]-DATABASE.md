@@ -24,7 +24,10 @@ The database has 7 tables:
 
 The diagram of my designed database:
 
-![](Aspose.Words.df2efaa6-dba8-45ba-8950-2121aaa8e8f9.001.jpeg)
+
+![Untitled Diagram drawio](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/b6f8ba89-4043-450c-89a1-5e44d108d840)
+
+
 
 ## 1. Room
 
