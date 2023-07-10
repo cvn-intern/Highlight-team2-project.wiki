@@ -13,7 +13,7 @@
 
 # <a name="_page0_x72.00_y277.04"></a>Specification
 
-- Players can change their username and avatar
+- Players can change their nickname and avatar
 - Players can join random room right away or find the one they like
 
 ## <a name="_page0_x72.00_y358.58"></a>**Term**
