@@ -42,13 +42,13 @@ This API is used to create a new room
 ```
 * Failed
 ```
-   {
-
-        "statusCode ": 40*,
+    {
 
         "success": false,
 
-        "error": "..."
+        "message": string,
+
+        "statusCode": number
 
     }
 ```
