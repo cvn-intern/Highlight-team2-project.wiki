@@ -23,6 +23,9 @@ This API is used to create a new theme
         "success": true,
 
         "message": "You have created a new theme successfully"
+        "data": {
+                  "theme_id": string
+                }
 
     }
 ```
