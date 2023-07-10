@@ -8,7 +8,7 @@ This API is used to create a new room
 ```json
     {
 
-        "Authorisation": "Bearer token"
+        "Authorization": "Bearer token"
 
     }
 ```
@@ -22,7 +22,6 @@ This API is used to create a new room
 | max_player | integer | true | maximum player that the room can accommodate |
 | host | string | true | id of the user that created currently create the room |
 | theme | string | true | id of theme that created or available |
-| max_point | number | true | the first player touch max_point will be the winner |
 | thumbnail | string | true | the photo of the theme |
 | number_of_round | integer | true | the number of round in a game play |
 | visibility | boolean | true | public or private to anyone |
