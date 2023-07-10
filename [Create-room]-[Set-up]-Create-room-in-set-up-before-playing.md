@@ -14,10 +14,10 @@
 
 # Specification
 You can create rooms to play in 2 ways:
-- Login
+- Non-login
   - You can create rooms with basic configuration without logging in but will only be able to choose the theme with the available guess word
 
-- Non-login
+- Login
   - You can create a room with basic configuration by logging in will be able to choose a theme and configure guess word as you like
 
 
