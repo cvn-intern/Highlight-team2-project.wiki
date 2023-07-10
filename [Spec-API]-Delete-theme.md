@@ -4,7 +4,7 @@
 This API is used to delete the theme that the user already created 
 
 ## Endpoint:
-`DELETE: /api/v1/room/creator/{theme_id}`
+`DELETE: /api/v1/room/creator/{user_theme_id}`
 
 ### Request:
 | params    | type    | required | description |
