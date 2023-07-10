@@ -27,7 +27,8 @@ The database has 7 tables:
 The diagram of my designed database:
 
 
-![Untitled Diagram drawio (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/471b1c0b-9937-4c4e-9a8f-d75a0d354d3a)
+
+![Untitled Diagram drawio (4)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/54056245-5758-4c0c-a68f-84784b6e7355)
 
 
 
@@ -46,6 +47,7 @@ The diagram of my designed database:
 |theme(Foreign key)|integer|unique identifier theme which the host chose|
 |number\_of\_round|integer|the number of rounds will play in this room.|
 |time\_per\_round|integer|the time for each round|
+|level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
 |language (Foreign key)|string|the main language will apply in this room.|
 |is_public|boolean|public or private room (true: public, false: private)|
 |code\_room|string|unique identifier for each room.|
@@ -105,6 +107,7 @@ The diagram of my designed database:
 |word|string|word (Constraint: 2<= word.length)|
 |theme (Foreign key)|string|word belong what topic|
 |source\_language|string|this word from what nation|
+|level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
 
 ## 6. Theme
 
@@ -136,5 +139,6 @@ The diagram of my designed database:
 |topic (Foreign key)|string|word belong what topic|
 |source\_language|string|this word from what nation|
 |creator (Foreign key)|integer|unique identifier for each user|
+|level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
 |created_at|integer|the time creation|
 |updated_at|integer|the time updation|
