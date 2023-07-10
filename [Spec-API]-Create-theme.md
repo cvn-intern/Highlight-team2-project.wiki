@@ -46,7 +46,7 @@ This API is used to create a new theme
 ```
    {
 
-        "statusCode ": 40*,
+        "statusCode ": 400,
 
         "success": false,
 
