@@ -82,7 +82,7 @@ The diagram of my designed database:
 |language (Foreign key)|string|the main language of user|
 |created\_at|date|the time when user creates account|
 |updated\_at|date|the time when user updates their profile|
-|is\_login|boolean|indentify this user logined or guest. Default: false -> guest, true -> user logined|
+|is\_login|boolean|identify this user logined or guest. Default: false -> guest, true -> user logined|
 
 ## 4. RoomRound
 
