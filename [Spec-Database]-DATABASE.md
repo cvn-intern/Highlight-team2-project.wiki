@@ -117,7 +117,7 @@ The diagram of my designed database:
 |Column|type|description|
 | - | - | - |
 |id|integer|unique identifier for each topic|
-|name|string|the name of topic (Constraint: 2<= word.length)|
+|name|string|the name of topic (Constraint: 2<= name.length)|
 |thumbail|string|thumbnail to describe theme|
 
 ## 7. Language
