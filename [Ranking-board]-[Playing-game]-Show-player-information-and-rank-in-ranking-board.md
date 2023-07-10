@@ -14,9 +14,9 @@
 
 * [**Internal specification** ](#_page6_x72.00_y335.35)
 
-* [Extent of the impact** ](#_page6_x72.00_y396.35)
+* [**Extent of the impact** ](#_page6_x72.00_y396.35)
 
-* [Restriction**](#_page6_x72.00_y463.34)
+* [**Restriction**](#_page6_x72.00_y463.34)
 
 <a name="_page0_x72.00_y285.35"></a>Specification
 
@@ -49,8 +49,8 @@ Show player information and rank in ranking board
 
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**User information in ranking board**</p><p>![dsfb](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/9258332d-8ba4-48c0-b8aa-36b783630e09)</p>|
-||<p>**Profile pop-up screen**</p><p>![dsfb (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/a0a97cbc-0df7-42dd-a19e-5a4d712d064e)</p>|
+|**Screen**|<p>**User information in ranking board**</p><p>![dsfb (4)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/d84959cb-a017-4ae2-87da-dd489e2b6ff2)</p><p>**Profile pop-up screen**</p><p>![dsfb (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/15608188-0ed3-40e4-82b3-f7b6dc69dbd7)
+</p>|
 |**Word management**||
 
 **Summary**
@@ -155,5 +155,9 @@ If two (or more) players have the same point, the player who gets that point ear
 
 <a name="_page6_x72.00_y290.19"></a>**Error**
 
-<a name="_page6_x72.00_y335.35"></a>Internal specification <a name="_page6_x72.00_y396.35"></a>Extent of the impact <a name="_page6_x72.00_y463.34"></a>Restriction
+<a name="_page6_x72.00_y335.35"></a>Internal specification 
+
+<a name="_page6_x72.00_y396.35"></a>Extent of the impact 
+
+<a name="_page6_x72.00_y463.34"></a>Restriction
 * * * * * * * * * 
