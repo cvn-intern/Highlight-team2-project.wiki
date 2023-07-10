@@ -42,7 +42,7 @@ The diagram of my designed database:
 |number\_of\_round|integer|the number of rounds will play in this room.|
 |time\_per\_round|integer|the time for each round|
 |language (Foreign key)|string|the main language will apply in this room.|
-|visibility|boolean|public or private room (true: public, false: private)|
+|is_public|boolean|public or private room (true: public, false: private)|
 |code\_room|string|unique identifier for each room.|
 |created\_at|date|room creation time|
 |updated\_at|date|room updation time|
