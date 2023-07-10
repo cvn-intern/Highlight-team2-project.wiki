@@ -5,8 +5,9 @@
 1. [**User**](#_page3_x72.00_y86.55)
 1. [**RoomRound**](#_page3_x72.00_y379.44)
 1. [**Word**](#_page3_x72.00_y650.32)
-1. [**Topic**](#_page4_x72.00_y243.34)
+1. [**Theme**](#_page4_x72.00_y243.34)
 1. [**Language**](#_page4_x72.00_y426.58)
+1. [**UserWord**](#_page4_x72.00_y426.58)
 
 # <a name="_page0_x72.00_y246.64"></a>Database specification
 
@@ -19,13 +20,15 @@ The database has 7 tables:
 - RoomRound
 - User
 - Word
-- Topic
+- Theme
 - Language
+- UserWord
 
 The diagram of my designed database:
 
 
-![Untitled Diagram drawio (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/6c8cb588-22b1-42b7-8b73-04e79c2b90db)
+![Untitled Diagram drawio (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/471b1c0b-9937-4c4e-9a8f-d75a0d354d3a)
+
 
 
 
@@ -39,14 +42,14 @@ The diagram of my designed database:
 | - | - | - |
 |id (Primary key)|integer|unique identifier for each room|
 |max\_player|integer|the maximum player in one room can join|
-|level|integer|level of difficulty. (0: easy, 1: medium, 2: hard)|
 |host (Foreign key)|integer|unique identifier who creates this room.|
-|theme(Foreign key)|integer|unique identifier which the host chose|
+|theme(Foreign key)|integer|unique identifier theme which the host chose|
 |number\_of\_round|integer|the number of rounds will play in this room.|
 |time\_per\_round|integer|the time for each round|
 |language (Foreign key)|string|the main language will apply in this room.|
 |is_public|boolean|public or private room (true: public, false: private)|
 |code\_room|string|unique identifier for each room.|
+|thumbnail|string|default is the thumbnail of theme|
 |created\_at|date|room creation time|
 |updated\_at|date|room updation time|
 
@@ -56,11 +59,13 @@ The diagram of my designed database:
 
 |Column|type|description|
 | - | - | - |
-|id\_room|integer|unique identifier for each room|
-|id\_user|integer|unique identifier for each player joining this room|
+|id\_room (Primary key)|integer|unique identifier for each room|
+|id\_user (Primary key)|integer|unique identifier for each player joining this room|
 |round|integer|round number|
 |score|integer|scores the player gets during the round|
+|total_score|integer|total score from round 1 to current round|
 |answered\_at|date|the time player answer correctly|
+|is_corrected|boolean|tick to know user's |
 
 ## 3. User
 
@@ -74,6 +79,7 @@ The diagram of my designed database:
 |language (Foreign key)|string|the main language of user|
 |created\_at|date|the time when user creates account|
 |updated\_at|date|the time when user updates their profile|
+|is\_login|boolean|indentify this user logined or guest. Default: false -> guest, true -> user logined|
 
 ## 4. RoomRound
 
@@ -86,6 +92,8 @@ The diagram of my designed database:
 |word|integer|key answer in this round|
 |start\_time|date|the time when the round started|
 |end\_time|date|the time when the round ended|
+|painter (Foreign key)|integer|the user who become a painter in current round|
+|next\_painter (Foreign key)|integer|the user who become a painter in next round|
 
 ## 5. Word
 
@@ -94,20 +102,19 @@ The diagram of my designed database:
 |Column|type|description|
 | - | - | - |
 |id (Primary key)|integer|unique identifier for each word|
-|word|string|word|
-|slug|string|slug for word|
-|topic|string|word belong what topic|
+|word|string|word (Constraint: 2<= word.length)|
+|theme (Foreign key)|string|word belong what topic|
 |source\_language|string|this word from what nation|
 
-## 6. Topic
+## 6. Theme
 
 <a name="_page4_x72.00_y243.34"></a> 
 
 |Column|type|description|
 | - | - | - |
 |id|integer|unique identifier for each topic|
-|name|string|the name of topic|
-|slug|string|slug for name|
+|name|string|the name of topic (Constraint: 2<= word.length)|
+|thumbail|string|thumbnail to describe theme|
 
 ## 7. Language
 
@@ -118,3 +125,16 @@ The diagram of my designed database:
 |code (Primary key)|string|unique identifier for each language|
 |name|string|the name of language|
 
+## 8. UserWord
+
+<a name="_page4_x72.00_y426.58"></a> 
+
+|Column|type|description|
+| - | - | - |
+|id (Primary key)|integer|unique identifier for each word|
+|word|string|word (Constraint: 2<= word.length)|
+|topic (Foreign key)|string|word belong what topic|
+|source\_language|string|this word from what nation|
+|creator (Foreign key)|integer|unique identifier for each user|
+|created_at|integer|the time creation|
+|updated_at|integer|the time updation|
