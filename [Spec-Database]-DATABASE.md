@@ -44,8 +44,8 @@ The diagram of my designed database:
 | - | - | - |
 |id (Primary key)|integer|unique identifier for each room|
 |max\_player|integer|the maximum player in one room can join|
-|host (Foreign key)|integer|unique identifier who creates this room.|
-|theme(Foreign key)|integer|unique identifier theme which the host chose|
+|host (Foreign key)|integer|identifier who creates this room.|
+|theme(Foreign key)|integer|identifier theme which the host chose|
 |number\_of\_round|integer|the number of rounds will play in this room.|
 |time\_per\_round|integer|the time for each round|
 |level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
@@ -62,8 +62,8 @@ The diagram of my designed database:
 
 |Column|type|description|
 | - | - | - |
-|id\_room (Primary key)|integer|unique identifier for each room|
-|id\_user (Primary key)|integer|unique identifier for each player joining this room|
+|id\_room (Primary key)|integer|identifier for each room|
+|id\_user (Primary key)|integer|identifier for each player joining this room|
 |round|integer|round number|
 |score|integer|scores the player gets during the round|
 |total_score|integer|total score from round 1 to current round|
@@ -90,7 +90,7 @@ The diagram of my designed database:
 
 |Column|type|description|
 | - | - | - |
-|id\_room (Primary key)|integer|unique identifier for each room|
+|id\_room (Primary key)|integer|identifier for each room|
 |round (Primary key)|integer|round number|
 |word|string|key answer in this round|
 |start\_time|date|the time when the round started|
@@ -139,7 +139,7 @@ The diagram of my designed database:
 |word|string|word (Constraint: 2<= word.length)|
 |topic (Foreign key)|string|word belong what topic|
 |source\_language|string|this word from what nation|
-|creator (Foreign key)|integer|unique identifier for each user|
+|creator (Foreign key)|integer|identifier who creates this word|
 |level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
 |created_at|integer|the time creation|
 |updated_at|integer|the time updation|
