@@ -92,7 +92,7 @@ The diagram of my designed database:
 | - | - | - |
 |id\_room (Primary key)|integer|unique identifier for each room|
 |round (Primary key)|integer|round number|
-|word|integer|key answer in this round|
+|word|string|key answer in this round|
 |start\_time|date|the time when the round started|
 |end\_time|date|the time when the round ended|
 |painter (Foreign key)|integer|the user who become a painter in current round|
