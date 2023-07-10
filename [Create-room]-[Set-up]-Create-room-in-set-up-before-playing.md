@@ -52,6 +52,12 @@ When users create a room, they can create a space to play games for everyone and
 * Item-11: Theme category
 * Item-12: Create room button, disabled by default.
 * Item-13: Exit button.
+* Item-14: Login link (non-logged in users).
+* Item-15: Filter theme select box (logged in users).
+* Item-16: List categories for filtering themes (Your themes, Official, and All), defaulted to “All” (logged in users).
+* Item-17: Create theme button (for logged in users).
+* Item-18: Edit theme link
+
 
 
 ### Operations
