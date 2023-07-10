@@ -107,7 +107,7 @@ The diagram of my designed database:
 |id (Primary key)|integer|unique identifier for each word|
 |word|string|word (Constraint: 2<= word.length)|
 |theme (Foreign key)|string|word belong what topic|
-|source\_language|string|this word from what nation|
+|source\_language (Foreign key)|string|this word from what nation|
 |level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
 
 ## 6. Theme
