@@ -47,7 +47,7 @@ The below terms are used in this specifications:
 
 |**Site position**|Home > Enter room ID > Play **OR** Home > Rooms > [RoomId]|
 | - | - |
-|Screen |<p>Play screen for drawers: </p><p>![screen_drawer](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/576c437c-67cf-46f7-a750-8be37fdf2819)</p><p>Play screen for chooser: </p><p>![chooser](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/43ee225a-cff7-4fa1-b86a-20f3d15d8963)</p> |
+|Screen |<p>Play screen for drawers: </p><p>![screen_drawer](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/576c437c-67cf-46f7-a750-8be37fdf2819)</p><p>Play screen for chooser: </p><p>![chooser](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/55f7b62f-77df-4d9d-803d-ea76f021eb9c)</p> |
 |Word management ||
 
 ## <a name="_page3_x69.00_y72.68"></a>**Summary** 
