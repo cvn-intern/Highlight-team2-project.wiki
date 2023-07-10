@@ -8,7 +8,7 @@ This API will change the room information
 
 **Endpoint** :
 
-`UPDATE: /api/v1/room/update`
+`PUT: /api/v1/room/update`
 
 **Header :**
 
