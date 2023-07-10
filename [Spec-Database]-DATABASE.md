@@ -28,8 +28,9 @@ The diagram of my designed database:
 
 
 
-![Untitled Diagram drawio (4)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/54056245-5758-4c0c-a68f-84784b6e7355)
 
+
+![Untitled Diagram drawio (5)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/2fcae981-504c-4ff0-becd-cf6a2c5b1253)
 
 
 
