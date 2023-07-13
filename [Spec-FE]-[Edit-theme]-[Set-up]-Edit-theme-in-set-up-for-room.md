@@ -48,8 +48,8 @@ Once you have created your own theme, you can edit or delete the words and edits
 * Item-14: Button update theme
 * Item-15: Button delete theme
 * Item-16: Modal confirm delete theme
-* Item-17: Confirm delete theme button
-* Item-18: Denine delete theme button
+* Item-17: Button accept 
+* Item-18: Button cancel 
 
 
 ### Operations
