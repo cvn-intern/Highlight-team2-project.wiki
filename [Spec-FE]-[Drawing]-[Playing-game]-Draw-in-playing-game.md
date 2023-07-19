@@ -34,20 +34,23 @@ The below terms are used in this specifications:
 You can draw and create images on the artboard using tools like pen, brush and shape. The player can adjust the size and color of the drawing tools and can erase or undo lines drawn on the canvas.
 
 ### Item descriptions
-* Item-1: Canvas
-* Item-2: Pen tool
-* Item-3: Brush tool
-* Item-4: Shape tool 
-* Item-5: Clear Canvas Button
-* Item-6: Undo Button
-* Item-7: Redo Button
-* Item-8: Brush Size Slider
-* Item-9: Brush Opacity Slider
-* Item-10: Eyedropper Tool
-* Item-11: Eraser
-* Item-12: Fill Bucked Tool
-* Item-13: Color Palette, this item is set black color by default
-
+* Item-1: Screen display draw
+* Item-1: Brush button
+* Item-2: Eraser button
+* Item-3: Rectangle button
+* Item-4: Circle button
+* Item-5: Triangle button
+* Item-6: Fill button
+* Item-7: Line button
+* Item-8: Bucket button
+* Item-9: Color picker button
+* Item-10: Clear canvas button
+* Item-11: Color picker
+* Item-12: Palette containing most used colors
+* Item-13: A square show which color is being used
+* Item-14: A button allow to toogle Item-11
+* Item-15: A type range input 
+* Item-16: Export image button
 
 
 ### Operations
