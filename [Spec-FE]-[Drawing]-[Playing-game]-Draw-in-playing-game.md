@@ -26,8 +26,7 @@ The below terms are used in this specifications:
 ## Drawing
 | Site position     | Home > Room > [Code Room]  |
 |-|-|
-| Screen | <h3>Canvas<h3>![canvas2](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/dea230c6-5020-4ff2-8ce0-362edee415e9)
-  <br> <hr> <h3>Tools for drawing and editing<h3>![super_paint_tools](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/c97d60de-1089-4a3d-b566-00969bd95acd)
+| Screen | <h3>Canvas<h3>![canvas2](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/dea230c6-5020-4ff2-8ce0-362edee415e9)<br> <hr> <h3>Tools for drawing and editing<h3>![super_paint_tools](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/c97d60de-1089-4a3d-b566-00969bd95acd)
 
 
 
