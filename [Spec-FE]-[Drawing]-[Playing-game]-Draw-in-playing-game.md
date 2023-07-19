@@ -71,7 +71,6 @@ You can draw and create images on the artboard using tools like pen, brush and s
 * Item-14 is a button used to toggle Item-11.
 * Item-15 allow you to adjust the width of your brush.
 * Item-16 is clicked, an image of Item-0 will be exported.
-* Item-16:
 
 ## Error
 
