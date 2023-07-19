@@ -33,9 +33,11 @@ The below terms are used in this specifications:
 
 
 
-|**Screen**|![answer-box](https://github.com/cvn-intern/Freshemy/assets/92099362/fc3c9897-f861-4ae6-b238-d576ef248db4)|
+|**Screen**|![answer-box](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/f183a7a0-3fde-476b-8ece-7cc101208e3d)|
 | - | - |
 |**Word management**||
+
+
 
 
 ### Summary
