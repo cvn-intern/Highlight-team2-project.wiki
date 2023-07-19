@@ -1,4 +1,4 @@
-# Send answer to Answer Box
+# Send answers to Answer Box
 
 ## Summary
 How answers are sent to Answer Box
