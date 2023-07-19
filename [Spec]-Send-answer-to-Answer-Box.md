@@ -26,7 +26,7 @@ _Example_
 |key|value type|description|
 |-----------|-----------|-----------|
 |user|string|username of sending user|
-|content|string|the content being sent|
+|content|string|the contentto be displayed on Answer Box|
 |type|string|font style for displaying answer status|
 |icon|string|key string to map to icon|
 
@@ -34,7 +34,7 @@ _Example_
 ```js
 {
   user: 'user123',
-  content: 'animal',
+  content: 'hit!',
   type: 'text-zinc-400',
   icon: 'XCircle'
 }
