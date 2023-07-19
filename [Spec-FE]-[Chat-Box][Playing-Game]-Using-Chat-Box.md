@@ -4,7 +4,7 @@
     - [Summary](#summary)
     - [Item descriptions](#item-descriptions)
     - [Operations](#operations)
-  - Error
+  - [Error](#error)
 - [Internal specification](#internal-specification)
 - [Extent of the impact](#extent-of-the-impact)
 - [Restriction](#restriction)
