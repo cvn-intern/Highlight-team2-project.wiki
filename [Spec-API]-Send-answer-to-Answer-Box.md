@@ -1,7 +1,7 @@
 # Create room page API
 
 ## Summary:
-This API is used to create a new room
+This API is used to send answer to Answer Box
 
 ### **Header :**
 - headers:
