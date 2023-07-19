@@ -34,7 +34,7 @@ The below terms are used in this specifications:
 You can draw and create images on the artboard using tools like pen, brush and shape. The player can adjust the size and color of the drawing tools and can erase or undo lines drawn on the canvas.
 
 ### Item descriptions
-* Item-1: Screen display draw
+* Item-1: Drawing screen
 * Item-1: Brush button
 * Item-2: Eraser button
 * Item-3: Rectangle button
@@ -54,20 +54,24 @@ You can draw and create images on the artboard using tools like pen, brush and s
 
 
 ### Operations
-* You can select different drawing tools from Item-2 to use for drawing on the canvas. For example, you can choose Item-2, Item-3, or Item-4 based on your preference.
-* When selected a drawing tool , you can choose the color to draw with from Item-13. Clicking on a color in the palette will set it as the active color for drawing.
-* When Item-5 is clicked, it will remove all drawings and clear the canvas, allowing you to start anew.
-* When Item-6 is clicked, it will revert the last drawing action, undoing the most recent change made on the canvas.
-* When Item-7 is clicked, it will restore the most recent change made on the canvas.
-* By adjusting Item-8, you can change the size or thickness of the drawing tool, such as the width of a brush stroke or line.
-* To modify the transparency or opacity of the drawing tool, you can slide Item-9. This control allows you to make the strokes more or less opaque.
-* When clicked Item-10, you can select a color from the canvas itself. Clicking on a specific area of the canvas will capture the color from that pixel.
-* You can use Item-11 to erase part or all of the content on the drawing board
-* You can use Item-12 to fill an entire area within the drawn image with the currently selected color from Item-13
-* You can interact with the Item-13 to select different colors for drawing. Clicking on a color in the palette will set it as the active color.
-
-
-
+* Item-0: Drawing screen is a component where you can interact by holding down left mouse and moving your mouse on it. 
+* Item-1 is clicked, pen style is change to "brush", now when you interact (hold down left mouse and move your mouse) on Item-0 a free style line will be created.
+* Item-2 is clicked, pen style is chaneg to "eraser", it the same as "brush" except color which is the background color (white)
+* Item-3 is clicked, pen style is change to "rectangle", from then when you interact on Item-0, a rectangle will be created base on start point and current point.
+* Item-4 is clicked, pen style is change to "circle", from then when you interact on Item-0, a circle will be created, the circle center is the start point and its radius is caculated from start point to current point.
+* Item-5 is clicked, pen style is changed to "triangle", this triangle is based on start point and current point.
+* Item-6 is clicked, fill mode is turned on, from then whenever you draw a rectangle, circle or a triangle, it will be filled with color.
+* Item-7 is clicked, pen style is changed to "line", from then whenever you interact on Item-0, a line will be created.
+* Item-8 is clicked, pen style is changed to "bucket", from then whenever you click on Item-0, surround pixels being same color with the pixel at current point will be change into current color.
+* Item-9 is clicked, pen style is changed to "picker", from then whenever you click on Item-0, current color will be set into the color at that pixel.
+* Item-10 is clicked, a pop up will be show to confirm if you want to clear all of Item-0, if you click "Yes", Item-0 will be reset and turn into white.
+* Item-11 is a color which allows you chose current color and opacity.
+* Item-12 is a basic palette with common colors that you can set to current color.
+* Item-13 is just a square displaying the current color, whenever the current color change, its background change.
+* Item-14 is a button used to toggle Item-11.
+* Item-15 allow you to adjust the width of your brush.
+* Item-16 is clicked, an image of Item-0 will be exported.
+* Item-16:
 
 ## Error
 
