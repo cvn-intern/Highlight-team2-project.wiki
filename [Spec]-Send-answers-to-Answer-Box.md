@@ -10,7 +10,7 @@ How answers are sent to Answer Box
 |key|value type|description|
 |-----------|-----------|-----------|
 |codeRoom|string|The code of the room Client is currently in|
-|message|string|The answer being submitted by a user in current room|
+|message|string|The answer being submitted by Client|
 
 _Example_
 ```js
@@ -21,12 +21,12 @@ _Example_
 ```
 
 ## Server
-* Broadcast Content (server only broadcast to user in the room with `codeRoom` in Client's message)
+* Broadcast Content (server only broadcast to user in the room with `codeRoom` contained Client's message)
 
 |key|value type|description|
 |-----------|-----------|-----------|
 |user|string|username of sending user|
-|content|string|the contentto be displayed on Answer Box|
+|content|string|the content to be displayed on Answer Box|
 |type|string|font style for displaying answer status|
 |icon|string|key string to map to icon|
 
