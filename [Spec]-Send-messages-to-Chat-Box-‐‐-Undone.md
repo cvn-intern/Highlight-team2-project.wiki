@@ -5,6 +5,7 @@ How messages are sent to Chat Box
 
 
 ## Client
+### Sending message
 * Client's messages are emitted to server on channel `chat-room` with following format:
 
 |key|value type|description|
@@ -19,6 +20,10 @@ _Example_
   message: 'hello!'
 }
 ```
+
+### Leaving room
+
+### Joining room
 
 ## Server
 * Broadcast Content (server only broadcast to user in the room with `codeRoom` contained Client's message)
