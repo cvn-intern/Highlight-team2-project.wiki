@@ -26,7 +26,7 @@ The below terms are used in this specifications:
 ## Drawing
 | Site position     | Home > Room > [Code Room]  |
 |-|-|
-| Screen | <h3>Canvas<h3>![canvas2](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/dea230c6-5020-4ff2-8ce0-362edee415e9)<br> <hr> <h3>Tools for drawing and editing<h3>![super_paint_tools](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/c97d60de-1089-4a3d-b566-00969bd95acd)<h3>Cursor for each pen style<h3>![Untitled Diagram drawio (2)](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/2b7091dd-4ce1-4995-aad3-9949457951bb)
+| Screen | <h3>Canvas<h3>![canvas2](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/dea230c6-5020-4ff2-8ce0-362edee415e9)<br><h3>Tools for drawing and editing<h3>![super_paint_tools](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/c97d60de-1089-4a3d-b566-00969bd95acd)<h3>Cursor for each pen style<h3>![Untitled Diagram drawio (2)](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/2b7091dd-4ce1-4995-aad3-9949457951bb)
 
 
 
@@ -51,6 +51,11 @@ You can draw and create images on the artboard using tools like pen, brush and s
 * Item-14: A button allow to toogle Item-11
 * Item-15: A type range input 
 * Item-16: Export image button
+* Item-17: Cursor: pen tool
+* Item-18: Cursor: eraser
+* Item-19: Cursor: plus
+* Item-20: Cursor: color picker
+* Item-21: Cursor: bucket
 
 
 ### Operations
@@ -71,6 +76,11 @@ You can draw and create images on the artboard using tools like pen, brush and s
 * Item-14 is a button used to toggle Item-11.
 * Item-15 allow you to adjust the width of your brush.
 * Item-16 is clicked, an image of Item-0 will be exported.
+* When pen style is brush, default cursor will be changed into Item-17
+* When pen style is eraser, default cursor will be changed into Item-18
+* When pen style is rectangle. triangle or circle, default cursor will be changed into Item-19
+* When pen style is picker, default cursor will be changed into Item-20
+* When pen style is bucket, default cursor will be changed into Item-21
 
 ## Error
 
