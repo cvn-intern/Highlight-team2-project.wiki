@@ -34,7 +34,8 @@ The below terms are used in this specifications:
 
 
 
-|**Screen**|![chat-box](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/d6f6f65b-0c92-405a-a7ed-ca436497bc9e)|
+
+|**Screen**|![chat-box](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/63e7bea2-dcd4-4574-9606-d6c6c843f2ad)|
 | - | - |
 |**Word management**||
 ## Summary
