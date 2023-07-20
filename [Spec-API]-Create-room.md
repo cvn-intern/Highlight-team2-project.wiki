@@ -14,60 +14,48 @@ This API is used to create a new room
 ```
 
 ## Endpoint:
-`POST: /api/v1/room/create`
+`POST: /api/v1/rooms`
 
 ### Request:
 | params    | type    | required | description |
 |-----------|----------|----------|----------|
 | max_player | integer | true | maximum player that the room can accommodate |
-| host | string | true | id of the user that created currently create the room |
+|number_of_round|integer| true | the number of round which players will play |
+|time_per_round|integer|true|the time from start to end every round|
 | theme | string | true | id of theme that created or available |
 | thumbnail | string | true | the photo of the theme |
-| number_of_round | integer | true | the number of round in a game play |
-| visibility | boolean | true | public or private to anyone |
+| is_public| boolean | true | public or private to anyone |
+|language|string|true|the main language in room|
 
 ### Response:
 * Success
-```
-   {
-
-        "statusCode ": 201,
-
-        "success": true,
-
-        "message": "You have created a new room successfully",
-
-        "data": {
-            "id": "123456775432",
-            "max_player": "levanteo@gmail.com",
-            "host": "Le Van Teo",
-            "theme": "123",
-            "time_per_round": 60,
-            "thumbnail": "https://cdn.discordapp.com/attachments/3271y48i12723184",
-            "language": "english",
-            "visibility": false,
-            "code_room": "#$%#$FD234",
-        }
-
-
-
-    }
+```json
+{
+    "id": 5,
+    "code_room": "HWVJY51G_5",
+    "max_player": 8,
+    "time_per_round": 60,
+    "number_of_round": 3,
+    "thumbnail": "https://cdn-icons-png.flaticon.com/512/5205/5205074.png",
+    "is_public": true,
+    "host": 70,
+    "theme": 1,
+    "language": "en",
+    "created_at": "2023-07-18T09:49:32.064Z",
+    "updated_at": "2023-07-18T09:49:32.064Z"
+}
 ```
 * Failed
-```
-    {
-
-        "success": false,
-
-        "message": string,
-
-        "statusCode": number
-
-    }
+```json
+{
+    "message": string,
+    "error": string,
+    "statusCode": number
+}
 ```
 
 Response codes:
-- 201: Created successful
-- 400: If the request is failed
-- 401: If Unauthorised
-- 500: If the server is down
+- 200: OK
+- 403: Forbidden
+- 400: Bad Request
+- 500: Internal server error
