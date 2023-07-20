@@ -13,7 +13,7 @@
 
 # <a name="_page0_x72.00_y277.04"></a>Specification
 
-- Players can change their nickname and avatar
+- Players can change their nickname, avatar and language.
 - Players can join random room right away or find the one they like
 
 ## <a name="_page0_x72.00_y358.58"></a>**Term**
@@ -29,11 +29,9 @@ The below terms are used in this specifications:
 ## **Play now**
 
 
-
-
 |**Site position**|Home|
 | - | - |
-|**Screen**|<p>**Home page screen**</p><p>![image1](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/0c0df2f8-9edb-495e-8906-e541cdab9658)</p><p>**Avatar select popup**</p><p>![image2](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/4c849b0a-4b44-4eca-b670-36668700da5e)</p>|
+|**Screen**|<p>**Home page screen**</p><p>![asjdkhsa drawio (2)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/64c5da10-033d-470f-a43c-d4b96a6bef41)</p><p>**Avatar select popup**</p><p>![asjdkhsa drawio (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/dd77e0d7-306e-42be-8d87-8cac42ee3e55)</p>|
 |**Word management**||
 ### **Summary**
 
