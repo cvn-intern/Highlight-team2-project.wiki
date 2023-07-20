@@ -1,4 +1,4 @@
-# [Play now] [Homepage] Quick play
+# [Play now] [Homepage] Enter game
 
 - [Specification](#_page0_x72.00_y277.04)
   - [Term](#_page0_x72.00_y358.58)
@@ -15,6 +15,7 @@
 
 - Players can change their nickname, avatar and language.
 - Players can join random room right away or find the one they like
+- Players can login by their Google account to achieve more features 
 
 ## <a name="_page0_x72.00_y358.58"></a>**Term**
 
@@ -26,7 +27,7 @@ The below terms are used in this specifications:
 | - | - |
 |user|It’s user using the app|
 
-## **Play now**
+## **Enter game**
 
 
 |**Site position**|Home|
@@ -35,7 +36,7 @@ The below terms are used in this specifications:
 |**Word management**||
 ### **Summary**
 
-If users want to join the game as fast as possible, they only need to input their username and then find the room they want to play or just simply join a random room. Moreover, they can also change their avatar.
+If users want to join the game as fast as possible, they only need to input their username and then find the room they want to play or just simply join a random room. Moreover, they can also change their avatar. In the other hand, if users want to experience all the game's features, they must login. At this moment, we provide a way which user can login via their Google account
 
 ### <a name="_page1_x72.00_y658.91"></a>**Item descriptions**
 
@@ -48,6 +49,7 @@ If users want to join the game as fast as possible, they only need to input thei
 - Item-7: Avatars scroll list
 - Item-8: Avatar card
 - Item-9: Confirm button
+- Item-10: Login with Google button
 
 ### <a name="_page2_x72.00_y188.37"></a>**Operations**
 
@@ -55,3 +57,4 @@ If users want to join the game as fast as possible, they only need to input thei
 - Item-2 is the input allows users to fill in their nickname
 - If users click on Item-4, they will be navigated to “find room” page
 - If users click on Item-5, they will join one random game
+- If users click on Item-10, there will be a popup where users can login by their google account
