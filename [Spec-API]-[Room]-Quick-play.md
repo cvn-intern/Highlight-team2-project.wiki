@@ -24,6 +24,11 @@ User logined
 ### Response:
 * Success
 ```json
+string
+```
+
+** Example
+```json
 "UL2NAGK_4"
 ```
 * Failed
@@ -32,6 +37,15 @@ User logined
     "message": string,
     "error": string,
     "statusCode": number
+}
+```
+
+** Example
+```json
+{
+    "response": "Can not found available room!",
+    "status": 404,
+    "message": "Can not found available room!"
 }
 ```
 
