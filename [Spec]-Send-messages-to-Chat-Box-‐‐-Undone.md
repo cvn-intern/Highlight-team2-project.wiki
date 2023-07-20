@@ -5,7 +5,6 @@ How messages are sent to Chat Box
 
 
 ## Client
-### Sending message
 * Client's messages are emitted to server on channel `chat-room` with following format:
 
 |key|value type|description|
@@ -21,19 +20,17 @@ _Example_
 }
 ```
 
-### Leaving room
-
-### Joining room
-
 ## Server
 * Broadcast Content (server only broadcast to user in the room with `codeRoom` contained Client's message)
 
 |key|value type|description|
 |-----------|-----------|-----------|
 |user|string|username of sending user|
-|content|string|the messages being sent by Client|
+|content|string|the content to be shown in Chat Box|
 |type|string|font style for displaying on Chat Box|
 |icon|string|key string to map to icon|
+
+### Sending message
 
 _Example_
 ```js
@@ -44,4 +41,24 @@ _Example_
   icon: 'XCircle'
 }
 ```
+### Leaving room
+_Example_
+```js
+{
+  user: 'user123',
+  content: 'left',
+  type: 'text-red-400',
+  icon: 'LogOut'
+}
+```
 
+### Joining room
+_Example_
+```js
+{
+  user: 'user123',
+  content: 'joined',
+  type: 'text-green-400',
+  icon: 'Info'
+}
+```
