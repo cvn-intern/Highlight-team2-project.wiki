@@ -31,6 +31,24 @@ This API is used to create a new room
 * Success
 ```json
 {
+    "id": number,
+    "code_room": string,
+    "max_player": number,
+    "time_per_round": number,
+    "number_of_round": number,
+    "thumbnail": string,
+    "is_public": boolean,
+    "host": number,
+    "theme": number,
+    "language": string,
+    "created_at": Date,
+    "updated_at": Date
+}
+```
+
+** Example
+```json
+{
     "id": 5,
     "code_room": "HWVJY51G_5",
     "max_player": 8,
@@ -51,6 +69,15 @@ This API is used to create a new room
     "message": string,
     "error": string,
     "statusCode": number
+}
+```
+
+** Example
+```json
+{
+    "message": "Forbidden resource",
+    "error": "Forbidden",
+    "statusCode": 403
 }
 ```
 
