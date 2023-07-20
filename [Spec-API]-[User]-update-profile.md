@@ -30,7 +30,7 @@ It apply for both guest and logined user
 {
         "nickname": string,
         "avatar": string,
-        "language": "en",
+        "language": string,
         "provider": string | null,
         "id_provider": string | null,
         "id": number,
