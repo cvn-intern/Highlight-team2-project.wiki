@@ -67,10 +67,6 @@ This API is used to login with Google
 }
 ```
 
-** Example
-```json
-
-```
 Response codes:
 - 200: OK
 - 400: Bad Request
