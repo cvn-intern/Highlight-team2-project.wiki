@@ -4,11 +4,23 @@
 This API is used to login with Google
 
 ### **Header :**
+- headers:
+```json
+    {
+
+        "Authorization": "Bearer token"
+
+    }
+```
 
 ## Endpoint:
-`GET: /api/v1/auth/google/login`
+`POST: /api/v1/auth/google/login`
 
 ### Request:
+| params    | type    | required | description |
+|-----------|----------|----------|----------|
+| token | string| true  | google's token for getting account information  |
+
 
 ### Response:
 * Success
