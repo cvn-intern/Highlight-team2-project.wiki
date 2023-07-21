@@ -49,7 +49,7 @@ Show player information and rank in ranking board
 
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**User information in ranking board**</p><p>![dsfb (4)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/d84959cb-a017-4ae2-87da-dd489e2b6ff2)</p><p>**Profile pop-up screen**</p><p>![dsfb (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/15608188-0ed3-40e4-82b3-f7b6dc69dbd7)
+|**Screen**|<p>**User information in ranking board**</p><p>![dsfb drawio](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/904b4639-aed0-459f-9b00-7333c2c5da26)</p><p>**Profile pop-up screen**</p><p>![dsfb (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/15608188-0ed3-40e4-82b3-f7b6dc69dbd7)
 </p>|
 |**Word management**||
 
