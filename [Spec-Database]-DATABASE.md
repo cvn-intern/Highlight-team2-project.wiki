@@ -111,8 +111,8 @@ CREATE TABLE IF NOT EXISTS public.roomuser
 
 |Column|type|description|
 | - | - | - |
-|id\_room (Primary key)|integer|identifier for each room|
-|id\_user (Primary key)|integer|identifier for each player joining this room|
+|room\_id (Primary key)|integer|identifier for each room|
+|user\_id (Primary key)|integer|identifier for each player joining this room|
 |score|integer|scores the player gets during the round|
 |answered\_at|date|the time player answer correctly|
 
@@ -148,7 +148,7 @@ CREATE TABLE IF NOT EXISTS public."user"
 |provider|string|identify user login by facebook, google|
 |id\_provider|string|id of account facebook or google|
 |nickname|string|the display name when user plays game|
-|language (Foreign key)|string|the main language of user|
+|language\_code (Foreign key)|string|the main language of user|
 |created\_at|date|the time when user creates account|
 |updated\_at|date|the time when user updates their profile|
 
@@ -183,7 +183,7 @@ CREATE TABLE IF NOT EXISTS public.roomround
 
 |Column|type|description|
 | - | - | - |
-|id\_room (Primary key)|integer|identifier for each room|
+|room\_id (Primary key)|integer|identifier for each room|
 |current_round (Primary key)|integer|the current round number|
 |word|string|key answer in this round|
 |started\_at|date|the time when the round started|
@@ -218,9 +218,9 @@ CREATE TABLE IF NOT EXISTS public.word
 | - | - | - |
 |id (Primary key)|integer|unique identifier for each word|
 |word|string|word (Constraint: 2<= word.length)|
-|level|integer| enum [0,1,2]. Default: 0. (0: easy, 1: medium, 2: hard)|
-|theme (Foreign key)|string|word belong what topic|
-|source\_language (Foreign key)|string|this word from what nation|
+|difficulty|string| enum [easy, medium,hard]. Default: easy|
+|words_collection_id (Foreign key)|string|word belong what words collection|
+|creator_id (Foreign key)|string|word is created by whom|
 
 ## 6. Theme
 SQL code:
@@ -283,11 +283,8 @@ CREATE TABLE IF NOT EXISTS public.words_collection
 
 |Column|type|description|
 | - | - | - |
-|id (Primary key)|integer|unique identifier for each word|
-|word|string|word (Constraint: 2<= word.length)|
-|topic (Foreign key)|string|word belong what topic|
-|source\_language (Foreign key)|string|this word from what nation|
-|creator (Foreign key)|integer|identifier who creates this word|
-|level|integer|diffculty level. Default: 0. (0: easy, 1: medium, 2: hard)|
+|id (Primary key)|integer|unique identifier for each words collection|
+|is_created_by_system|boolean|check if this collection is created by system, so it can't be delete or edit by normal user|
+|theme_id (Foreign key)|integer|words collection is using which theme|
 |created_at|integer|the time creation|
 |updated_at|integer|the time updation|
