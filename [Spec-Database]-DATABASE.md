@@ -75,12 +75,12 @@ CREATE TABLE IF NOT EXISTS public.room
 | - | - | - |
 |id (Primary key)|integer|unique identifier for each room|
 |max\_player|integer|the maximum player in one room can join|
-|host (Foreign key)|integer|identifier who creates this room.|
-|theme(Foreign key)|integer|identifier theme which the host chose|
+|host\_id (Foreign key)|integer|identifier who creates this room.|
+|words_collection_id\_id(Foreign key)|integer|identifier words collection which the host chose|
 |number\_of\_round|integer|the number of rounds will play in this room.|
 |time\_per\_round|integer|the time for each round|
-|language (Foreign key)|string|the main language will apply in this room.|
-|is_public|boolean|public or private room (true: public, false: private)|
+|language\_code (Foreign key)|string|the main language will apply in this room.|
+|is\_public|boolean|public or private room (true: public, false: private)|
 |code\_room|string|unique identifier for each room.|
 |thumbnail|string|default is the thumbnail of theme|
 |created\_at|date|room creation time|
