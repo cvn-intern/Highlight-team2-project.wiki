@@ -13,7 +13,7 @@
 
 My team chooses Postgres to store data for my project. Postgres is a relationship database. We use pgAdmin to manage postgres.
 
-The database has 7 tables:
+The database has 8 tables:
 
 - Room
 - RoomUser
