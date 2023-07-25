@@ -37,29 +37,30 @@ SQL code:
 ```
 CREATE TABLE IF NOT EXISTS public.room
 (
-    id integer NOT NULL DEFAULT nextval('room_id_seq'::regclass),
+    id integer NOT NULL,
     code_room character varying COLLATE pg_catalog."default" NOT NULL,
+    max_player integer,
     time_per_round integer NOT NULL,
     number_of_round integer NOT NULL,
     thumbnail character varying COLLATE pg_catalog."default" NOT NULL,
     is_public boolean NOT NULL DEFAULT true,
-    created_at timestamp without time zone NOT NULL DEFAULT '2023-07-11 16:01:32.099964'::timestamp without time zone,
-    updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-11 16:01:32.099964'::timestamp without time zone,
-    host integer,
-    theme integer,
-    language character varying COLLATE pg_catalog."default",
+    created_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
+    updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
+    host_id integer,
+    words_collection_id integer,
+    language_code character varying COLLATE pg_catalog."default",
     CONSTRAINT "PK_c6d46db005d623e691b2fbcba23" PRIMARY KEY (id),
     CONSTRAINT "UQ_3894204acc6f0e88fffb23c716e" UNIQUE (code_room),
-    CONSTRAINT "FK_776cbbdc01be0f5c6f09feb33a2" FOREIGN KEY (language)
+    CONSTRAINT "FK_4a3ecc80069b5e8c315d3a33b32" FOREIGN KEY (language_code)
         REFERENCES public.language (code) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION,
-    CONSTRAINT "FK_9e30ca0f4ad804ada30b2ff8b5a" FOREIGN KEY (host)
+    CONSTRAINT "FK_bd18dee6d0bc5caab60e8a704e5" FOREIGN KEY (host_id)
         REFERENCES public."user" (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION,
-    CONSTRAINT "FK_d7a91e4337247916e2223cd6ae8" FOREIGN KEY (theme)
-        REFERENCES public.theme (id) MATCH SIMPLE
+    CONSTRAINT "FK_f1cc011dae2c842575672399d3d" FOREIGN KEY (words_collection_id)
+        REFERENCES public.words_collection (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION
 )
@@ -90,16 +91,16 @@ SQL code:
 ```
 CREATE TABLE IF NOT EXISTS public.roomuser
 (
-    id_room integer NOT NULL,
-    id_user integer NOT NULL,
+    room_id integer NOT NULL,
+    user_id integer NOT NULL,
     score integer NOT NULL DEFAULT 0,
     answered_at timestamp without time zone,
-    CONSTRAINT "PK_fe4dcb99dff8f6c34333e9d07d8" PRIMARY KEY (id_room, id_user),
-    CONSTRAINT "FK_5e7cf018e967ae70ed7a15f4b6b" FOREIGN KEY (id_user)
+    CONSTRAINT "PK_ed8cee3d4bf4f051f7098f02a09" PRIMARY KEY (room_id, user_id),
+    CONSTRAINT "FK_162490c04bddc0c62cc2d903ddb" FOREIGN KEY (user_id)
         REFERENCES public."user" (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION,
-    CONSTRAINT "FK_f5eaa55ca6662caa1ceefdaab39" FOREIGN KEY (id_room)
+    CONSTRAINT "FK_d3f8d5f9984c1771b48c2040eee" FOREIGN KEY (room_id)
         REFERENCES public.room (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION
@@ -123,14 +124,14 @@ CREATE TABLE IF NOT EXISTS public."user"
     id integer NOT NULL DEFAULT nextval('user_id_seq'::regclass),
     avatar character varying COLLATE pg_catalog."default" NOT NULL,
     nickname character varying COLLATE pg_catalog."default" NOT NULL,
-    is_guest boolean NOT NULL DEFAULT false,
+    is_guest boolean NOT NULL DEFAULT true,
     provider user_provider_enum,
     id_provider character varying COLLATE pg_catalog."default",
-    created_at timestamp without time zone NOT NULL DEFAULT '2023-07-12 08:22:44.594074'::timestamp without time zone,
-    updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-12 08:22:44.594074'::timestamp without time zone,
-    language character varying COLLATE pg_catalog."default",
+    created_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
+    updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
+    language_code character varying COLLATE pg_catalog."default",
     CONSTRAINT "PK_cace4a159ff9f2512dd42373760" PRIMARY KEY (id),
-    CONSTRAINT "FK_44e3d73b0a8324670f0fc1f57e1" FOREIGN KEY (language)
+    CONSTRAINT "FK_1a4658671f0d0f7e5788c7954fc" FOREIGN KEY (language_code)
         REFERENCES public.language (code) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION
@@ -156,20 +157,20 @@ SQL code:
 ```
 CREATE TABLE IF NOT EXISTS public.roomround
 (
-    id_room integer NOT NULL,
+    room_id integer NOT NULL,
     current_round integer NOT NULL DEFAULT 1,
     word character varying COLLATE pg_catalog."default",
     started_at timestamp without time zone NOT NULL,
     ended_at timestamp without time zone NOT NULL,
     painter integer,
     next_painter integer,
-    CONSTRAINT "PK_16e48d96fc6de1c428209526008" PRIMARY KEY (id_room),
-    CONSTRAINT "FK_16e48d96fc6de1c428209526008" FOREIGN KEY (id_room)
-        REFERENCES public.room (id) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION,
+    CONSTRAINT "PK_af86c5a12994958fe26a90cb5da" PRIMARY KEY (room_id),
     CONSTRAINT "FK_9f1cbc2efebf4e6f87cbe59090d" FOREIGN KEY (next_painter)
         REFERENCES public."user" (id) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION,
+    CONSTRAINT "FK_af86c5a12994958fe26a90cb5da" FOREIGN KEY (room_id)
+        REFERENCES public.room (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION,
     CONSTRAINT "FK_b3e48fce126db6ae4fcebbaad40" FOREIGN KEY (painter)
@@ -197,16 +198,16 @@ CREATE TABLE IF NOT EXISTS public.word
 (
     id integer NOT NULL DEFAULT nextval('word_id_seq'::regclass),
     word character varying COLLATE pg_catalog."default" NOT NULL,
-    level word_level_enum NOT NULL DEFAULT '0'::word_level_enum,
-    theme integer,
-    source_language character varying COLLATE pg_catalog."default",
+    difficulty word_difficulty_enum NOT NULL DEFAULT 'easy'::word_difficulty_enum,
+    words_collection_id integer,
+    creator_id integer,
     CONSTRAINT "PK_ad026d65e30f80b7056ca31f666" PRIMARY KEY (id),
-    CONSTRAINT "FK_131cad354fca12faed791930849" FOREIGN KEY (source_language)
-        REFERENCES public.language (code) MATCH SIMPLE
+    CONSTRAINT "FK_1d497dfe859559796e239f0f161" FOREIGN KEY (creator_id)
+        REFERENCES public."user" (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION,
-    CONSTRAINT "FK_585357ed7cdfb5612b9d314c8a0" FOREIGN KEY (theme)
-        REFERENCES public.theme (id) MATCH SIMPLE
+    CONSTRAINT "FK_f1fe227dbd2a8ce60794a906388" FOREIGN KEY (words_collection_id)
+        REFERENCES public.words_collection (id) MATCH SIMPLE
         ON UPDATE NO ACTION
         ON DELETE NO ACTION
 )
@@ -251,6 +252,7 @@ CREATE TABLE IF NOT EXISTS public.language
     name character varying COLLATE pg_catalog."default" NOT NULL,
     CONSTRAINT "PK_465b3173cdddf0ac2d3fe73a33c" PRIMARY KEY (code)
 )
+
 ```
 
 <a name="_page4_x72.00_y426.58"></a> 
@@ -263,7 +265,19 @@ CREATE TABLE IF NOT EXISTS public.language
 ## 8. Words Collection
 SQL code:
 ```
-
+CREATE TABLE IF NOT EXISTS public.words_collection
+(
+    id integer NOT NULL DEFAULT nextval('words_collection_id_seq'::regclass),
+    is_created_by_system boolean NOT NULL DEFAULT false,
+    created_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
+    updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
+    theme_id integer,
+    CONSTRAINT "PK_f394eec17a3ea60401eb8650d35" PRIMARY KEY (id),
+    CONSTRAINT "FK_2d5a486dbfc13e351c3bd7ee2e9" FOREIGN KEY (theme_id)
+        REFERENCES public.theme (id) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION
+)
 ```
 <a name="_page4_x72.00_y426.58"></a> 
 
