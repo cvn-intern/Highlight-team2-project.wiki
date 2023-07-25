@@ -28,7 +28,7 @@ The diagram of my designed database:
 
 
 
-![database](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/aa124264-8ffb-48fc-8184-9e68589c6650)
+![New DataBase](https://github.com/cvn-intern/Highlight-team2-project/assets/58035150/6d1cd64c-32ab-476c-a8b4-d53b3c9c0329)
 
 
 
