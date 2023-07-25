@@ -7,7 +7,7 @@
 1. [**Word**](#_page3_x72.00_y650.32)
 1. [**Theme**](#_page4_x72.00_y243.34)
 1. [**Language**](#_page4_x72.00_y426.58)
-1. [**UserWord**](#_page4_x72.00_y426.58)
+1. [**Words Collection**](#_page4_x72.00_y426.58)
 
 # <a name="_page0_x72.00_y246.64"></a>Database specification
 
@@ -260,33 +260,10 @@ CREATE TABLE IF NOT EXISTS public.language
 |code (Primary key)|string|unique identifier for each language|
 |name|string|the name of language|
 
-## 8. UserWord
+## 8. Words Collection
 SQL code:
 ```
-CREATE TABLE IF NOT EXISTS public.userword
-(
-    id integer NOT NULL DEFAULT nextval('userword_id_seq'::regclass),
-    word character varying COLLATE pg_catalog."default" NOT NULL,
-    level userword_level_enum NOT NULL DEFAULT '0'::userword_level_enum,
-    created_at timestamp without time zone NOT NULL DEFAULT '2023-07-12 08:22:44.594074'::timestamp without time zone,
-    updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-12 08:22:44.594074'::timestamp without time zone,
-    theme integer,
-    source_language character varying COLLATE pg_catalog."default",
-    creator integer,
-    CONSTRAINT "PK_da4b2d12e0659ee368e152c248e" PRIMARY KEY (id),
-    CONSTRAINT "FK_44665fd63467514a480d0b016d1" FOREIGN KEY (theme)
-        REFERENCES public.theme (id) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION,
-    CONSTRAINT "FK_4cce6b03d4264e1a2ad39392a58" FOREIGN KEY (creator)
-        REFERENCES public."user" (id) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION,
-    CONSTRAINT "FK_ac30cb4af41c761b0db59b476fe" FOREIGN KEY (source_language)
-        REFERENCES public.language (code) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION
-)
+
 ```
 <a name="_page4_x72.00_y426.58"></a> 
 
