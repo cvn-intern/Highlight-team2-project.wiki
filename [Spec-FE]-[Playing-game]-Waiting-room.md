@@ -27,7 +27,7 @@ The below terms are used in this specifications:
 
 | Site position     | Home > Room > [Code Room]  |
 |-|-|
-| Screen | <h3>Waiting room UI<h3>![asjdkhsa drawio (8)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/aba0ed0c-b5ba-4d42-b317-0e53593bb9f2)<br><h3>Error<h3>![asjdkhsa drawio (7)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/02e90eab-b6b9-4e06-b354-6d2cc4282572)<br>|
+| Screen | <h3>Waiting room UI<h3>![asjdkhsa drawio (8)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/aba0ed0c-b5ba-4d42-b317-0e53593bb9f2)<br><h3>Error<h3>![asjdkhsa drawio (7)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/02e90eab-b6b9-4e06-b354-6d2cc4282572)<br><h3>**Avatar select popup**</h3><h3>![asjdkhsa drawio (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/dd77e0d7-306e-42be-8d87-8cac42ee3e55)</h3>|
 
 
 
@@ -36,11 +36,23 @@ The below terms are used in this specifications:
 You will join a waiting room before joining room. In this screen, you will see the information of this room include code room, theme, the number of current member, the number of round. Moreover, you can change nickname, avatar or login with google account before playing to join room.
 
 ### Item descriptions
-* Item-1: back to homepage.
-* Item-2: button change avatar.
-* Item-3: input to change nickname.
-* Item-4: button login with google.
-* Item-5: board information of
+* Item-1: Back to homepage button.
+* Item-2: Button to choose default avatar.
+* Item-3: Nickname input.
+* Item-4: Button login with google.
+- Item-5: Avatar select pop-up
+- Item-6: Close pop-up button
+- Item-7: Avatars scroll list
+- Item-8: Avatar card
+- Item-9: Confirm button
+* Item-10: The room's player status.
+* Item-11: The room's play button.
+* Item-12: Notification popup.
+* Item-13: Room information area.
+* Item-14: Room theme name and code.
+* Item-15: Theme's name and thumbnail.
+* Item-16: The room's round number.
+* Item-17: The room's language.
 
 
 ### Operations
