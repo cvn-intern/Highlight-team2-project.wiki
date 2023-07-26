@@ -40,11 +40,11 @@ You will join a waiting room before joining room. In this screen, you will see t
 * Item-2: Button to choose default avatar.
 * Item-3: Nickname input.
 * Item-4: Button login with google.
-- Item-5: Avatar select pop-up
-- Item-6: Close pop-up button
-- Item-7: Avatars scroll list
-- Item-8: Avatar card
-- Item-9: Confirm button
+* Item-5: Avatar select pop-up
+* Item-6: Close pop-up button
+* Item-7: Avatars scroll list
+* Item-8: Avatar card
+* Item-9: Confirm button
 * Item-10: The room's player status.
 * Item-11: The room's play button.
 * Item-12: Notification popup.
@@ -56,28 +56,14 @@ You will join a waiting room before joining room. In this screen, you will see t
 
 
 ### Operations
-* Item-0: Drawing screen is a component where you can interact by holding down left mouse and moving your mouse on it. 
-* Item-1 is clicked, pen style is change to "brush", now when you interact (hold down left mouse and move your mouse) on Item-0 a free style line will be created.
-* Item-2 is clicked, pen style is chaneg to "eraser", it the same as "brush" except color which is the background color (white)
-* Item-3 is clicked, pen style is change to "rectangle", from then when you interact on Item-0, a rectangle will be created base on start point and current point.
-* Item-4 is clicked, pen style is change to "circle", from then when you interact on Item-0, a circle will be created, the circle center is the start point and its radius is caculated from start point to current point.
-* Item-5 is clicked, pen style is changed to "triangle", this triangle is based on start point and current point.
-* Item-6 is clicked, fill mode is turned on, from then whenever you draw a rectangle, circle or a triangle, it will be filled with color.
-* Item-7 is clicked, pen style is changed to "line", from then whenever you interact on Item-0, a line will be created.
-* Item-8 is clicked, pen style is changed to "bucket", from then whenever you click on Item-0, surround pixels being same color with the pixel at current point will be change into current color.
-* Item-9 is clicked, pen style is changed to "picker", from then whenever you click on Item-0, current color will be set into the color at that pixel.
-* Item-10 is clicked, a pop up will be show to confirm if you want to clear all of Item-0, if you click "Yes", Item-0 will be reset and turn into white.
-* Item-11 is a color which allows you chose current color and opacity.
-* Item-12 is a basic palette with common colors that you can set to current color.
-* Item-13 is just a square displaying the current color, whenever the current color change, its background change.
-* Item-14 is a button used to toggle Item-11.
-* Item-15 allow you to adjust the width of your brush.
-* Item-16 is clicked, an image of Item-0 will be exported.
-* When pen style is brush, default cursor will be changed into Item-17
-* When pen style is eraser, default cursor will be changed into Item-18
-* When pen style is rectangle. triangle or circle, default cursor will be changed into Item-19
-* When pen style is picker, default cursor will be changed into Item-20
-* When pen style is bucket, default cursor will be changed into Item-21
+* Item-1 is clicked, it will redirect you to the home page.
+* If users click on Item-2, Item-5 will be shown. Then, the users can choose their own avatar available (Item-8) on Item-7. After finishing choosing, click Item-9 to save the avatar or Item-6 to cancel the actions.
+* In item-3, users can change their nickname with max character is 10.
+* If users click on Item-4, there will be a popup where users can login by their google account
+* Item-14 is the complination of theme's name and the code of the room.
+* If the user click on the item-11, the system will check if the input of the nick name is valid or not. It will have 2 cases as below:
+  * If the nickname is not empty and less than or equal 10 character, it will direct the user to the coresponding room.
+  * If the nickname is invalid, item-12 will popup.
 
 ## Error
 
