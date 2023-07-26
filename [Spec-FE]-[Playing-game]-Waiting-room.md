@@ -25,11 +25,9 @@ The below terms are used in this specifications:
 
 ## Waiting room
 
-![asjdkhsa drawio (5)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/28521ff2-b93b-44f0-a2eb-5ebc5a0ee38f)
-
 | Site position     | Home > Room > [Code Room]  |
 |-|-|
-| Screen | <h3>Waiting room UI<h3>![asjdkhsa drawio (4)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/d82467a9-070b-470c-9481-befbac8f90c1)<br>|
+| Screen | <h3>Waiting room UI<h3>![asjdkhsa drawio (5)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/73468d3f-2805-474c-98ec-16c469cd1e2f)<br><h3>Error<h3>![asjdkhsa drawio (7)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/02e90eab-b6b9-4e06-b354-6d2cc4282572)<br>|
 
 
 
