@@ -29,9 +29,12 @@ The below terms are used in this specifications:
 
 ## <a name="_page0_x72.00_y706.72"></a>**Show words for painter chosen**
 
+
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**Screen choose word**</p><p>![image1](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/d83b13a3-8d8c-4baa-aaec-b176da232a7c)</p><p>**Screen out of time**</p><p>![image2](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/0c883c71-ee72-4ced-97a9-dfe1381d22b4)</p><p>**Screen inform switch turn**</p><p>![image3](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/4388cc6d-b75d-418e-a7bf-720c1811f59e)</p>|
+
+
+|**Screen**|<p>**Screen choose word**</p><p>![image1](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/d83b13a3-8d8c-4baa-aaec-b176da232a7c)</p><p>**Screen out of time**</p><p>![inactive](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/d00e4387-e768-4c68-9d6f-631979cbe613)</p><p>**Screen inform switch turn**</p><p>![new-turn](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/eafdb52e-94b6-4947-a44a-1c04075cde2c)</p>|
 |**Word management**||
 ### <a name="_page1_x72.00_y685.24"></a>**Summary**
 
