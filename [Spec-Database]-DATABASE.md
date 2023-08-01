@@ -202,10 +202,6 @@ CREATE TABLE IF NOT EXISTS public.word
     words_collection_id integer,
     creator_id integer,
     CONSTRAINT "PK_ad026d65e30f80b7056ca31f666" PRIMARY KEY (id),
-    CONSTRAINT "FK_1d497dfe859559796e239f0f161" FOREIGN KEY (creator_id)
-        REFERENCES public."user" (id) MATCH SIMPLE
-        ON UPDATE NO ACTION
-        ON DELETE NO ACTION,
     CONSTRAINT "FK_f1fe227dbd2a8ce60794a906388" FOREIGN KEY (words_collection_id)
         REFERENCES public.words_collection (id) MATCH SIMPLE
         ON UPDATE NO ACTION
@@ -220,7 +216,6 @@ CREATE TABLE IF NOT EXISTS public.word
 |word|string|word (Constraint: 2<= word.length)|
 |difficulty|string| enum [easy, medium,hard]. Default: easy|
 |words_collection_id (Foreign key)|string|word belong what words collection|
-|creator_id (Foreign key)|string|word is created by whom|
 
 ## 6. Theme
 SQL code:
@@ -273,6 +268,10 @@ CREATE TABLE IF NOT EXISTS public.words_collection
     updated_at timestamp without time zone NOT NULL DEFAULT '2023-07-25 09:36:53.921238'::timestamp without time zone,
     theme_id integer,
     CONSTRAINT "PK_f394eec17a3ea60401eb8650d35" PRIMARY KEY (id),
+    CONSTRAINT "FK_1d497dfe859559796e239f0f161" FOREIGN KEY (creator_id)
+        REFERENCES public."user" (id) MATCH SIMPLE
+        ON UPDATE NO ACTION
+        ON DELETE NO ACTION,
     CONSTRAINT "FK_2d5a486dbfc13e351c3bd7ee2e9" FOREIGN KEY (theme_id)
         REFERENCES public.theme (id) MATCH SIMPLE
         ON UPDATE NO ACTION
@@ -286,5 +285,6 @@ CREATE TABLE IF NOT EXISTS public.words_collection
 |id (Primary key)|integer|unique identifier for each words collection|
 |is_created_by_system|boolean|check if this collection is created by system, so it can't be delete or edit by normal user|
 |theme_id (Foreign key)|integer|words collection is using which theme|
+|creator_id (Foreign key)|string|word is created by whom|
 |created_at|integer|the time creation|
 |updated_at|integer|the time updation|
