@@ -79,9 +79,9 @@ When users create a room, they can create a space to play games for everyone and
   * Item-12 will be enabled (if no previous Item-8 has been selected).
   * If any previous Item-8  selected exists, it will be unhighlighted and highlighted in the currently selected theme by the user.
 
-* When Item-15 is clicked (logged in users):
-* Item-16 will be displayed, About theme category, refer [Theme options]: 
-* When clicked anywhere and Item-20 is currently displayed, Item-20 will be hidden.
+* When Item-15 is clicked:
+  * Item-16 will be displayed, About theme category, refer [Theme options]: 
+  * When clicked anywhere and Item-20 is currently displayed, Item-20 will be hidden.
 
 * When select the option in Item-16: (logged in users):
   * The value of Item-15 will be changed to the selected value in Item-16.
