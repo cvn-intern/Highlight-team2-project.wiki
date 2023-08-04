@@ -44,7 +44,7 @@ When users create a room, they can create a space to play games for everyone and
 * Item-3: Adjust the points, defaulted to 120 points.
 * Item-4: Incremental list for the points.
 * Item-5: Visibility setting, defaulted to display as private.
-* Item-6: Language selection.
+* Item-6: Language select box.
 * Item-7: Themes list
 * Item-8: Theme
 * Item-9: Theme avatar
@@ -53,10 +53,9 @@ When users create a room, they can create a space to play games for everyone and
 * Item-12: Create room button, disabled by default.
 * Item-13: Exit button.
 * Item-14: Scroll bar
-* Item-15: Filter theme select box (logged in users).
+* Item-15: Filter theme select box.
 * Item-16: List categories for filtering themes (Your themes, Official, and All), defaulted to “All” (logged in users).
 * Item-17: Create theme link button (for logged in users).
-* Item-18: Edit theme link
 
 
 
@@ -99,9 +98,9 @@ When users create a room, they can create a space to play games for everyone and
 
 * You can scroll Item-14 to display more of Item-7.
 
-* When hovering any Item-8 of your theme created, Item-18 will be displayed
-* When Item-18 is clicked, you will be redirected to the edit theme page
-  * For more details, please refer to this spec.
+[//]: <> (* When hovering any Item-8 of your theme created, Item-18 will be displayed)
+[//]: <> (* When Item-18 is clicked, you will be redirected to the edit theme page)
+  [//]: <> (* For more details, please refer to this spec.)
 
 
 ### Theme options (in Item-16)
