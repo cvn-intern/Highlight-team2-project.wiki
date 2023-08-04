@@ -32,7 +32,11 @@ The below terms are used in this specifications:
 ## Create room
 | Site position     | Home > Room > [Create Room]    |
 |-|-|
-| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/df43eba7-9a27-41f8-91da-d0c2d5bcea72" width="300" align="middle"> <br> <hr> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/536ac050-c809-4a5c-9421-906d96ef96eb" width="300" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/82f16953-71c3-44fc-9f06-9ed1f4a4bfe6" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/ea31cf98-a295-4f9a-a559-4f401121d3c5" width="700" align="middle"> <br> <hr> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/4c79e6fd-930c-4b91-b374-149074fdb2ed" width="800" align="middle"> |
+| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a212f9a6-51f8-44fe-b2f7-d5c292085a3a" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/82f16953-71c3-44fc-9f06-9ed1f4a4bfe6" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/ea31cf98-a295-4f9a-a559-4f401121d3c5" width="700" align="middle"> <br> <hr> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/4c79e6fd-930c-4b91-b374-149074fdb2ed" width="800" align="middle"> |
+
+
+
+
 
 
 
