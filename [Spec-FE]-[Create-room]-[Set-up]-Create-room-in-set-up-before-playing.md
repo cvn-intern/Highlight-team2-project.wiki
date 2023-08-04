@@ -32,16 +32,7 @@ The below terms are used in this specifications:
 ## Create room
 | Site position     | Home > Room > [Create Room]    |
 |-|-|
-| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a212f9a6-51f8-44fe-b2f7-d5c292085a3a" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/82f16953-71c3-44fc-9f06-9ed1f4a4bfe6" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/ea31cf98-a295-4f9a-a559-4f401121d3c5" width="700" align="middle"> <br> <hr> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/4c79e6fd-930c-4b91-b374-149074fdb2ed" width="800" align="middle"> |
-
-
-
-
-
-
-
-
-
+| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a212f9a6-51f8-44fe-b2f7-d5c292085a3a" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/497ad929-1e41-41b0-86a6-7603a2661478" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/7ba72847-5280-4e66-9e6d-f3f539354620" width="900" align="middle">|
 
 
 ### Summary
@@ -53,7 +44,7 @@ When users create a room, they can create a space to play games for everyone and
 * Item-3: Adjust the points, defaulted to 120 points.
 * Item-4: Incremental list for the points.
 * Item-5: Visibility setting, defaulted to display as private.
-* Item-6: Scroll bar.
+* Item-6: Language selection.
 * Item-7: Themes list
 * Item-8: Theme
 * Item-9: Theme avatar
@@ -61,7 +52,7 @@ When users create a room, they can create a space to play games for everyone and
 * Item-11: Theme category
 * Item-12: Create room button, disabled by default.
 * Item-13: Exit button.
-* Item-14: Login link (non-logged in users).
+* Item-14: Scroll bar
 * Item-15: Filter theme select box (logged in users).
 * Item-16: List categories for filtering themes (Your themes, Official, and All), defaulted to “All” (logged in users).
 * Item-17: Create theme link button (for logged in users).
@@ -81,7 +72,7 @@ When users create a room, they can create a space to play games for everyone and
 * When Item-5 is clicked and in private mode, Item-5 will switch to public mode and be highlighted.
 * When Item-5 is clicked and in private mode and Item-5 is already highlighted, Item-5 will switch back to private mode.
 
-* You can scroll Item-6 to display more of Item-7.
+* Item-6 allow user to select the displaying language of the room
 
 * When any Item-8  is clicked:
   * The Item-8 selected will be highlighted
@@ -106,8 +97,7 @@ When users create a room, they can create a space to play games for everyone and
 
 * When Item-13 is clicked, you will be returned to the choose room page.
 
-* When Item-14 is clicked, you will be redirected to the login page. (non-logged in users):
-  * For more details, please refer to this spec.
+* You can scroll Item-14 to display more of Item-7.
 
 * When hovering any Item-8 of your theme created, Item-18 will be displayed
 * When Item-18 is clicked, you will be redirected to the edit theme page
