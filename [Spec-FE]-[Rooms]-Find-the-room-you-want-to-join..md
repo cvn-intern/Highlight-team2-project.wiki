@@ -33,7 +33,7 @@ The below terms are used in this specifications:
 
 |**Site position**|Home > Rooms|
 | - | - |
-|**Screen**|<p>![adsfsadf](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/27dd8585-5a16-4f8b-bb31-5ccafe28809b)</p><p>Find rooms screen</p><p>![Screenshot 2023-08-07 164803](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/d570c1ea-9bc6-4e69-958e-8564f43a9980)</p><p>No rooms found screen</p>|
+|**Screen**|<p>Find rooms screen</p><p>![adsfsadf](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/27dd8585-5a16-4f8b-bb31-5ccafe28809b)</p><p>No rooms found screen</p><p>![Screenshot 2023-08-07 164803](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/d570c1ea-9bc6-4e69-958e-8564f43a9980)</p>|
 |**Word management**||
 ### <a name="_page2_x72.00_y72.00"></a>**Summary**
 
