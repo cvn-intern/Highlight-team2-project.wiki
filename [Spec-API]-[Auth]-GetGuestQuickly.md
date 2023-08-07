@@ -1,4 +1,4 @@
-# get guest quickly API
+# Get Guest Quickly API
 
 ## Summary:
 This API is used to get guest quickly
@@ -7,8 +7,6 @@ This API is used to get guest quickly
 
 ## Endpoint:
 `GET: /api/v1/auth/register-guest`
-
-### Request:
 
 ### Response:
 * Success
