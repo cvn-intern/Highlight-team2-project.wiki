@@ -34,8 +34,7 @@ The below terms are used in this specifications:
 
 
 
-
-|**Screen**|![chat-box](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/63e7bea2-dcd4-4574-9606-d6c6c843f2ad)|
+|**Screen**|![image](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/e9ab03a9-c426-4e8d-be86-fc8983cf6cc5)|
 | - | - |
 |**Word management**||
 ## Summary
@@ -69,9 +68,9 @@ Players can send and receive messages from other players. Beside that player can
   - Joining room: information icon
 - Item-7 is username of the player who have commit that action
 - Item-8 is additional information about the committed action
-- Sending message: correspond message
-- Joining room: a string “joined”
-- Leaving room: a string “left”
+  - Sending message: correspond message
+  - Joining room: a string “joined”
+  - Leaving room: a string “left”
 
 ## Error
 
