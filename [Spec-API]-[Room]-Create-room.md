@@ -20,12 +20,10 @@ This API is used to create a new room
 | params    | type    | required | description |
 |-----------|----------|----------|----------|
 | max_player | integer | true | maximum player that the room can accommodate |
-|number_of_round|integer| true | the number of round which players will play |
-|time_per_round|integer|true|the time from start to end every round|
-| theme | string | true | id of theme that created or available |
-| thumbnail | string | true | the photo of the theme |
-| is_public| boolean | true | public or private to anyone |
-|language|string|true|the main language in room|
+| words_collection_id | integer | true | the id of words collection this room use
+| number_of_round | integer | true | the number of round which players will play |
+| time_per_round | integer | true | the time from start to end every round|
+| is_public | boolean | true | public or private to anyone |
 
 ### Response:
 * Success
@@ -33,14 +31,17 @@ This API is used to create a new room
 {
     "id": number,
     "code_room": string,
+    "host_id": number,
+    "words_collection_id": number,
+    "is_created_by_system": false,
     "max_player": number,
     "time_per_round": number,
     "number_of_round": number,
     "thumbnail": string,
     "is_public": boolean,
-    "host": number,
     "theme": number,
-    "language": string,
+    "language_code": string,
+    "satus": string,
     "created_at": Date,
     "updated_at": Date
 }
@@ -49,18 +50,20 @@ This API is used to create a new room
 ** Example
 ```json
 {
-    "id": 5,
-    "code_room": "HWVJY51G_5",
+    "id": 2,
+    "code_room": "5C3N2Y6_2",
+    "host_id": 5,
+    "words_collection_id": 1,
+    "is_created_by_system": false,
     "max_player": 8,
     "time_per_round": 60,
     "number_of_round": 3,
-    "thumbnail": "https://cdn-icons-png.flaticon.com/512/5205/5205074.png",
+    "thumbnail": "https://media.istockphoto.com/vectors/animal-circle-pattern-vector-id175606088?k=6&m=175606088&s=170667a&w=0&h=h8NFINyj_616W34sy_2bSq7s_NfVQhOzJHiU6p1NkGc=",
     "is_public": true,
-    "host": 70,
-    "theme": 1,
-    "language": "en",
-    "created_at": "2023-07-18T09:49:32.064Z",
-    "updated_at": "2023-07-18T09:49:32.064Z"
+    "language_code": "en",
+    "status": "wait-for-players",
+    "created_at": "2023-08-07T09:33:08.587Z",
+    "updated_at": "2023-08-07T09:33:08.587Z"
 }
 ```
 * Failed
