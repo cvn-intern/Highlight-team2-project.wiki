@@ -33,7 +33,7 @@ The below terms are used in this specifications:
 ## Create room
 | Site position     | Home > Room > [Create Room]    |
 |-|-|
-| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a88302b0-b510-4c07-90d2-8beebc0a6a7e" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/497ad929-1e41-41b0-86a6-7603a2661478" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/7ba72847-5280-4e66-9e6d-f3f539354620" width="900" align="middle">|
+| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a88302b0-b510-4c07-90d2-8beebc0a6a7e" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/df146960-7cab-45df-9be5-4e0e826d04b9" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/475a69c6-5780-4760-8316-60b61eef4657" width="900" align="middle">|
 
 
 ### Summary
