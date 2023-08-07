@@ -27,9 +27,7 @@ The below terms are used in this specifications:
 
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**The screen show word for drawer**</p><p>
-![image](https://github.com/cvn-intern/Highlight-team2-project/assets/85026053/5543e85e-55d0-4e8a-8b76-bf4b0cc1e46b)
-</p>|
+|**Screen**|<p>**The screen show word for drawer**</p><p>![image](https://github.com/cvn-intern/Highlight-team2-project/assets/85026053/5543e85e-55d0-4e8a-8b76-bf4b0cc1e46b)</p>|
 |**Word management**||
 ### <a name="_page1_x72.00_y464.96"></a>**Summary**
 
