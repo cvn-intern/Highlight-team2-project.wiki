@@ -71,6 +71,14 @@ It apply for both guest and logined user
     "statusCode": 403
 }
 ```
+```json
+{
+    "response": "Avatar is not in default avatars!",
+    "status": 400,
+    "message": "Avatar is not in default avatars!",
+    "name": "HttpException"
+}
+```
 
 Response codes:
 - 200: OK
