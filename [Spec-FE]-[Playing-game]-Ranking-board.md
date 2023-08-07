@@ -49,8 +49,7 @@ Show player information and rank in ranking board
 
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**User information in ranking board**</p><p>![dsfb drawio](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/904b4639-aed0-459f-9b00-7333c2c5da26)</p><p>**Profile pop-up screen**</p><p>![dsfb (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/15608188-0ed3-40e4-82b3-f7b6dc69dbd7)
-</p>|
+|**Screen**|<p>**User information in ranking board**</p><p>![asdfasdf](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/9f13629e-2979-4be6-909b-b3defe584d30)</p><p>**Profile pop-up screen**</p><p>![asdfasdf (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/66c4539a-e36c-4698-af0d-42662dd48af0)</p>|
 |**Word management**||
 
 **Summary**
@@ -77,14 +76,12 @@ All players will be ranked by their point on the Ranking Board, players are disp
 - Item-10: Profile label.
 - Item-11: Avatar of the player.
 - Item-12: Player’s name.
-- Item-13: Vote kick button.
-- Item-14: Block button.
-- Item-15: Close icon to close the pop-up screen.
-- Item-16: Displaying of an Empty Slot
+- Item-13: Kick button.
+- Item-14: Close icon to close the pop-up screen.
+- Item-15: Displaying of an Empty Slot
+- Item-16: Number to display the number of players in that room
 - Item-17: A ranked list consists of all players in the room.
-- Item-18: Block icon indicates the player who is blocked.
-- Item-19: Remove vote button.
-- Item-20: Unblock button.
+- Item-18: Triangle icon to show where you are in the ranking list.
 
 <a name="_page4_x72.00_y385.44"></a>**Operations**
 
@@ -103,27 +100,18 @@ All players will be ranked by their point on the Ranking Board, players are disp
 - Item-7 will appear to the left of the Item-1 of the player when that player gets the correct answer.
 - When the Item-7 appears, Item-3 and Item-4 will change its color to green.
 - Item-8 will appear to the right of the Item-1 of the user who is the host of that game.
+- Item-9 only appear to host, regular user can not see item-9 and its child items as below.
 - Item-9 will appear when the user clicks on Item-1 and it will show:
 - Item-10: Profile label.
 - Item-11: Avatar of the player.
 - Item-12: Player’s name.
-- Item-13: Vote kick button.
-- Item-14: Block button.
-- Item-15: Close icon to close the pop-up screen.
-- Item-9 will disappear when the user clicks on the Item-15.
-- When clicking on the Item-13:
-  - Item-13 will disappear
-  - Item-19 will show up.
-  - A message will appear in the Chat Box showing that you have voted to kick that player.
-  - If the vote of that player is larger than 50%, that player will be kicked.
-- When clicking on the Item-14:
-  - Item-14 will disappear.
-  - Item-18 will appear on that user avatar.
-  - Item-20 will show up.
-  - The chat of the player will no longer be showing up in your answer box and chat box but the other user can still see that user message.
-- Item-16 always appears statically at the bottom of the Ranking Board.
-- The number of Item-16 on the Ranking Board depends on the number of Empty Slot in that room.
-- Item-16 will transform to Item-1 (with according information) when there is a new player.
+- Item-13: Kick button.
+- Item-14: Close icon to close the pop-up screen.
+- Item-9 will disappear when the user clicks on the Item-14.
+- When clicking on the Item-13 that player will be kicked out of the room by host.
+- Item-15 always appears statically at the bottom of the Ranking Board.
+- The number of Item-15 on the Ranking Board depends on the number of Empty Slot in that room.
+- Item-15 will transform to Item-1 (with according information) when there is a new player.
 - Item-17 can contain Empty Slot.
 - Item-17’s length depends on the maximum number of players in the playing room.
 - Content in Item-17 is scrollable.
