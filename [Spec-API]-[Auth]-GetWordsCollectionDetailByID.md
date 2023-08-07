@@ -6,9 +6,12 @@ This api is used to get words collection information (including words list)
 ### **Header :**
 
 ## Endpoint:
-`GET: localhost:3000/api/v1/words-collection/:id`
+`GET: /api/v1/words-collection/:id`
 
 ### Request:
+| params    | type    | required | description |
+|-----------|----------|----------|----------|
+| id | number | true  | The id of the words collection we need to get detail information from  |
 
 ### Response:
 * Success
