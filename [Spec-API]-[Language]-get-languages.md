@@ -51,4 +51,5 @@ This API is used to get languages of system
 Response codes:
 - 200: OK
 - 400: Bad Request
+- 403: Forbidden
 - 500: Internal server error
