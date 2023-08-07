@@ -25,7 +25,7 @@ The below terms are used in this specifications:
 ## Create theme
 | Site position     | Home > Room > [Create Room] > [Create Theme]    |
 |-|-|
-| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/2a7da842-f782-4cf0-b585-be56eb94ece7" width="300" align="middle"> <br> <hr> <h3>The screen when no words are created<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/902284db-5d4b-46e0-812f-b50be874afed" width="900" align="middle"> <br> <hr> <h3>The screen when words were created<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/65e7c438-3362-4066-ba59-3d227dbf3398" width="900" align="middle">  |
+| Screen |   ![adsfsadf (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/31b1cc96-1c23-4da5-b3ed-c78ec1757853)<br> <hr> <h3>The screen when no words are created<h3> ![adsfsadf (2)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/7bac23f0-9f96-452c-835a-d8a0a075b4d9) <br> <hr> <h3>The screen when words were created<h3> ![adsfsadf (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/6ddc6c41-59e2-457b-a49b-769e7657eba4) |
 
 
 
@@ -47,7 +47,6 @@ The theme creation function allows players to create their own words or phrases 
 * Item-12: Icon delete word (only created when there's Item-10)
 * Item-13: Input search word
 * Item-14: Button save theme
-* Item-15: Exit button
 
 
 
