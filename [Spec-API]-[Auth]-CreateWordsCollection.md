@@ -6,7 +6,7 @@ This API is used to create new words collection
 ### **Header :**
 
 ## Endpoint:
-`GET: /api/v1/words-collection`
+`POST: /api/v1/words-collection`
 
 ### Request:
 | params    | type    | required | description |
