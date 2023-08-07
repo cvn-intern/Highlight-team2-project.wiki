@@ -13,7 +13,7 @@ This API is used to get rooms at rooms page
 ```
 
 ## Endpoint:
-`POST: /api/v1/rooms?theme=football club&language_code=en&search=foo`
+`GET: /api/v1/rooms?theme=football club&language_code=en&search=foo`
 
 ### Request:
 | params    | type    | required | description |
