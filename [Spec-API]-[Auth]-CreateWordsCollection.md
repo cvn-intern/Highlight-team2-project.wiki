@@ -1,4 +1,4 @@
-# get guest quickly API
+# Create words collection
 
 ## Summary:
 This API is used to create new words collection 
