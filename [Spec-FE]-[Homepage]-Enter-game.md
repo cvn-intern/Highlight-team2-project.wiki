@@ -32,7 +32,7 @@ The below terms are used in this specifications:
 
 |**Site position**|Home|
 | - | - |
-|**Screen**|<p>**Home page screen**</p><p>![asjdkhsa drawio (2)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/64c5da10-033d-470f-a43c-d4b96a6bef41)</p><p>**Avatar select popup**</p><p>![asjdkhsa drawio (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/dd77e0d7-306e-42be-8d87-8cac42ee3e55)</p>|
+|**Screen**|<p>**Home page screen**</p><p>![asdfasdf (6)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/c08a935d-f4ac-4f61-b034-5272d7345d68)</p><p>**Avatar select popup**</p><p>![asdfasdf (5)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/690b3df6-3cb1-49ac-8e72-9bfd0ac9a2fc)</p>|
 |**Word management**||
 ### **Summary**
 
