@@ -24,7 +24,8 @@ The below terms are used in this specifications:
 ## Create room
 | Site position     | Home > Room > [Create Room] > [Edit Theme]    |
 |-|-|
-| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/10cc638c-559c-46f9-ba47-7dc24aaa882e" width="300" align="middle"> <br> <hr> <h3>The screen when no words are created<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/d96f9d4b-89ea-43be-bb2d-ace4a1d7897e" width="900" align="middle"> <br> <hr> <h3>The modal confirm delete this theme<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/90364731/97df97a9-a228-425f-bbd0-5a1f6327c46e" width="900" align="middle">
+| Screen |  ![adsfsadf (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/31b1cc96-1c23-4da5-b3ed-c78ec1757853) <br> <hr> <h3>The screen when no words are created<h3> ![asdfasdf (3)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/8e3135b7-0324-4210-8e2b-ecde7f6da6d7) <br> <hr> <h3>The modal confirm delete this theme<h3> ![asdfasdf (2)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/05db9ca6-6269-49b4-901d-774e6b2b881a)
+
 
 
 
