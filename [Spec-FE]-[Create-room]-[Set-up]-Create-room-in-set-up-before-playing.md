@@ -29,10 +29,11 @@ The below terms are used in this specifications:
 | Room | This is the place where the game goes on based on the theme that the host chooses or creates |
 
 
+
 ## Create room
 | Site position     | Home > Room > [Create Room]    |
 |-|-|
-| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a212f9a6-51f8-44fe-b2f7-d5c292085a3a" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/497ad929-1e41-41b0-86a6-7603a2661478" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/7ba72847-5280-4e66-9e6d-f3f539354620" width="900" align="middle">|
+| Screen |  <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/a88302b0-b510-4c07-90d2-8beebc0a6a7e" width="600" align="middle"> <br> <hr> <h3>Screen when non-logged<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/497ad929-1e41-41b0-86a6-7603a2661478" width="900" align="middle"> <br> <hr> <h3>Screen when login<h3> <img src="https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/7ba72847-5280-4e66-9e6d-f3f539354620" width="900" align="middle">|
 
 
 ### Summary
