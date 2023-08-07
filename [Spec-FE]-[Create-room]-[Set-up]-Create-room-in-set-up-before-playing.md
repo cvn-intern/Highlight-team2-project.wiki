@@ -57,6 +57,7 @@ When users create a room, they can create a space to play games for everyone and
 * Item-15: Filter theme select box.
 * Item-16: List categories for filtering themes (Your themes, Official, and All), defaulted to “All” (logged in users).
 * Item-17: Create theme link button (for logged in users).
+* Item-17: Edit theme button (for logged in users).
 
 
 
