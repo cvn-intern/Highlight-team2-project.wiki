@@ -92,8 +92,10 @@ When users create a room, they can create a space to play games for everyone and
   * You will be redirected to the create theme page
   * For more details, please refer to this spec.
 
+* Item-17 is disabled when user do not log in.
+
 * When Item-18 is clicked (logged in users):
-  * You will be redirected to the edittheme page
+  * You will be redirected to the edit theme page
   * For more details, please refer to this spec.
 
 * When Item-12 is clicked:
