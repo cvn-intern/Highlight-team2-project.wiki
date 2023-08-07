@@ -26,17 +26,15 @@ _Example_
 |key|value type|description|
 |-----------|-----------|-----------|
 |user|string|username of sending user|
-|content|string|the content to be displayed on Answer Box|
-|type|string|font style for displaying answer status|
-|icon|string|key string to map to icon|
+|message|string|the message to be displayed on answer box|
+|type|number|a number to represent the answer status|
 
 _Example_
 ```js
 {
   user: 'user123',
   content: 'hit!',
-  type: 'text-zinc-400',
-  icon: 'XCircle'
+  type: 3,
 }
 ```
 
