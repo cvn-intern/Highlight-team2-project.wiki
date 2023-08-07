@@ -35,7 +35,7 @@ The below terms are used in this specifications:
 
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**The screen result when minimum one user hit answer**</p><p>![image1](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/fd883a0d-8de0-47a1-a6ea-2981f13a9270)</p><p>**The screen result when nobody hit answer**</p><p>![image2](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/8f91a9a1-1f1f-455d-91e4-62d1584a24dd)</p>|
+|**Screen**|<p>**The screen result when minimum one user hit answer**</p><p>![image1](https://github.com/cvn-intern/Highlight-team-2-research/assets/82590115/fd883a0d-8de0-47a1-a6ea-2981f13a9270)</p>|
 |**Word management**||
 ### <a name="_page1_x72.00_y464.96"></a>**Summary**
 
