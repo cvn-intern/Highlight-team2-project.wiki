@@ -24,20 +24,24 @@ This API is used to get information of specific room
 {
     "id": number,
     "code_room": string,
+    "host_id": number,
+    "words_collection_id": number,
+    "is_created_by_system": boolean,
     "max_player": number,
     "time_per_round": number,
     "number_of_round": number,
     "thumbnail": string,
     "is_public": boolean,
-    "created_at": Date,
-    "updated_at": Date,
+    "status": string,
+    "created_at": string,
+    "updated_at": string,
     "language": {
-        "name": string,
+        "name": string
     },
     "words_collection": {
         "id": number,
         "theme": {
-            "name": string,
+            "name": string
         }
     },
     "participants": number
@@ -49,20 +53,24 @@ This API is used to get information of specific room
 {
     "id": 1,
     "code_room": "ULSKJSH_1",
+    "host_id": 4,
+    "words_collection_id": 4,
+    "is_created_by_system": true,
     "max_player": 8,
     "time_per_round": 60,
     "number_of_round": 3,
     "thumbnail": "https://media.istockphoto.com/vectors/animal-circle-pattern-vector-id175606088?k=6&m=175606088&s=170667a&w=0&h=h8NFINyj_616W34sy_2bSq7s_NfVQhOzJHiU6p1NkGc=",
     "is_public": true,
-    "created_at": "2023-07-24T13:42:17.135Z",
-    "updated_at": "2023-07-24T13:42:17.135Z",
+    "status": "wait-for-players",
+    "created_at": "2023-08-07T05:51:11.363Z",
+    "updated_at": "2023-08-07T09:18:26.932Z",
     "language": {
         "name": "English"
     },
     "words_collection": {
-        "id": 1,
+        "id": 4,
         "theme": {
-            "name": "animal"
+            "name": "football club"
         }
     },
     "participants": 0
