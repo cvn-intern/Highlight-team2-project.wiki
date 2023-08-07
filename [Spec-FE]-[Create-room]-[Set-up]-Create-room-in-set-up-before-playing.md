@@ -92,6 +92,10 @@ When users create a room, they can create a space to play games for everyone and
   * You will be redirected to the create theme page
   * For more details, please refer to this spec.
 
+* When Item-18 is clicked (logged in users):
+  * You will be redirected to the edittheme page
+  * For more details, please refer to this spec.
+
 * When Item-12 is clicked:
   * The room will be saved with the values entered by the user in Item-1, Item-3, Item-5 , and the Item-8 selected 
   * If no Item-8 has been selected, Item-12 cannot be clicked.
