@@ -56,7 +56,7 @@ When one round of the game start
 
 - Item-1: show the word of the round.
 - If drawer clicks on Item-2, other players will see one character of the word. There would be maximum times (about 3) that drawer can hint the word.
-- If drawer clicks on Item-2, drawer will skip his turn and the round will be restart with the next drawer.
+- If drawer clicks on Item-3, drawer will skip his turn and the round will be restart with the next drawer.
 
 ## <a name="_page2_x72.00_y159.28"></a>**Error**
 
