@@ -38,16 +38,26 @@ When the painter has skipped the turn, this interval screen will display to all 
 ### Item descriptions
 
 - Item-1: Title screen
-- Item-2: Message to players
-- Item-2: Message to players
-- Item-2: Message to players
-- Item-2: Message to players
+- Item-2: 2nd-ranked user
+- Item-3: Sliver medal
+- Item-4: Name of 2nd-ranked user
+- Item-5: 1st-ranked user
+- Item-6: Gold medal
+- Item-7: Name of 1st-ranked user
+- Item-8: 3rd-ranked user
+- Item-9: Bronze medal
+- Item-10: Name of 3rd-ranked user
 
 
 ### Operations
 
-- Item-1 and Item-2 will appear to all users as notifications that the painter has skipped the turn
-- Item-1 and Item-2 are static and remain unchanged on screen.
+- Item-1 is static and remains unchanged on screen.
+- Item-2 is the user with 2nd-ranked score in the game with, Item-3 will appear in the in the site of 2nd-ranked user
+- Item-4 will display the name of the 2nd-ranked user
+- Item-5 is the user with 1st-ranked score in the game with, Item-6 will appear in the in the site of 1st-ranked user
+- Item-7 will display the name of the 1st-ranked user
+- Item-8 is the user with 1st-ranked score in the game with, Item-9 will appear in the in the site of 3rd-ranked user
+- Item-10 will display the name of the 3rd-ranked user
 
 ## Error
 # Internal specification
