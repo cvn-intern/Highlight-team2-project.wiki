@@ -27,7 +27,7 @@ The below terms are used in this specifications:
 
 | Site position     | Home > Room > [Code Room]  |
 |-|-|
-| Screen | <h3>Waiting room UI<h3>![asjdkhsa drawio (8)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/aba0ed0c-b5ba-4d42-b317-0e53593bb9f2)<br><h3>Error<h3>![asjdkhsa drawio (7)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/02e90eab-b6b9-4e06-b354-6d2cc4282572)<br><h3>**Avatar select popup**</h3><h3>![asjdkhsa drawio (1)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/dd77e0d7-306e-42be-8d87-8cac42ee3e55)</h3>|
+| Screen | <h3>Waiting room UI<h3>![asdfasdf (4)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/724d1fdf-df9f-4a7d-bd1b-eb42662d3eb9)<br><h3>Error<h3>![asjdkhsa drawio (7)](https://github.com/cvn-intern/Highlight-team2-project/assets/82590115/02e90eab-b6b9-4e06-b354-6d2cc4282572)<br><h3>**Avatar select popup**</h3><h3>![asdfasdf (5)](https://github.com/cvn-intern/Highlight-team2-project/assets/93875063/690b3df6-3cb1-49ac-8e72-9bfd0ac9a2fc)</h3>|
 
 
 
