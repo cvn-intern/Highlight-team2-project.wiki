@@ -1,4 +1,4 @@
-# Get rooms by query
+# Delete Words Collection
 
 ## Summary:
 This API is used to delete words collection by its id
