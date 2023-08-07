@@ -43,15 +43,15 @@ It apply for both guest and logined user
 ** Example
 ```json
 {
-        "nickname": "user63v9zy",
-        "avatar": "https://yt3.googleusercontent.com/-CFTJHU7fEWb7BYEb6Jh9gm1EpetvVGQqtof0Rbh-VQRIznYYKJxCaqv_9HeBcmJmIsp2vOO9JU=s900-c-k-c0x00ffffff-no-rj",
-        "language": "en",
-        "provider": null,
-        "id_provider": null,
-        "id": 286,
-        "is_guest": true,
-        "created_at": "2023-07-20T04:03:58.914Z",
-        "updated_at": "2023-07-20T04:03:58.914Z"
+    "nickname": "trungnguyen",
+    "avatar": "http://localhost:3000/avatars/meerkat.png",
+    "language": "en",
+    "provider": null,
+    "id_provider": null,
+    "id": 6,
+    "is_guest": true,
+    "created_at": "2023-08-07T09:33:08.587Z",
+    "updated_at": "2023-08-07T09:33:08.587Z"
 }
 ```
 * Failed
