@@ -22,6 +22,7 @@ The below terms are used in this specifications:
 |**Term**|**Description**|
 | - | - |
 |Players|Any user who has joined the current room.|
+|Painter|The player that is in turn of drawing. |
 
 ## Sending and Receiving messages
 
@@ -55,6 +56,7 @@ Players can send and receive messages from other players. Beside that player can
 ## Operations
 
 - Players can insert their messages in Item-1.
+- Item-1 is disabled if player is the painter of the current round
 - When a player hits the Enter key and Item-1’s content is not empty then their message will be displayed in Item-2.
 - Player’s message will be displayed in form of Item-5
 - The content in Item-2 is visible to all players in current and players who join the room later.
