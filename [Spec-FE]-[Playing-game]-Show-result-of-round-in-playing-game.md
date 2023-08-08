@@ -14,7 +14,6 @@
 # <a name="_page0_x72.00_y404.35"></a>Specification
 
 - Show screen result when one round finishes.
-- Informing the players that nobody hit the answer.
 - Screen result includes the answer key and the number of players who answers correctly.
 
 ## <a name="_page0_x72.00_y514.98"></a>**Term**
