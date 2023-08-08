@@ -57,6 +57,7 @@ Players can send their answer in this Answer Box, their answer then will be vali
 ### Operations
 
 - Players can type their answer in Item-1
+- Item-1 will be disabled when player has guessed the right answer
 - When players hit the Enter key their answer will be validated for correctness, the Enter key only take effect if their answer is not empty
 - If player’s answer is wrong, their answer will be displayed as Item-3
 - If player’s answer is close to the correct answer, their answer will be displayed as Item-4
