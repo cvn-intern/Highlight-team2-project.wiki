@@ -32,7 +32,7 @@ The below terms are used in this specifications:
 | - | - |
 
 
-|**Screen**|![answer-box](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/ea35d3e3-9190-41e8-8411-80e06761e51f)|
+|**Screen**|![image](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/cab0e25b-ca91-40b5-b3d2-c29d14921cbb)|
 | - | - |
 |**Word management**||
 
