@@ -27,8 +27,7 @@ _Example_
 |-----------|-----------|-----------|
 |user|string|username of sending user|
 |content|string|the content to be shown in Chat Box|
-|type|string|font style for displaying on Chat Box|
-|icon|string|key string to map to icon|
+|type|number|the type of the action on going|
 
 ### Sending message
 
@@ -37,8 +36,7 @@ _Example_
 {
   user: 'user123',
   content: 'hello!',
-  type: 'text-zinc-400',
-  icon: 'XCircle'
+  type: 2,
 }
 ```
 ### Leaving room
@@ -47,8 +45,7 @@ _Example_
 {
   user: 'user123',
   content: 'left',
-  type: 'text-red-400',
-  icon: 'LogOut'
+  type: 1,
 }
 ```
 
@@ -58,7 +55,6 @@ _Example_
 {
   user: 'user123',
   content: 'joined',
-  type: 'text-green-400',
-  icon: 'Info'
+  type: 0,
 }
 ```
