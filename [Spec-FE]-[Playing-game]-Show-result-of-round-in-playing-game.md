@@ -35,14 +35,11 @@ The below terms are used in this specifications:
 
 |**Site position**|Home > Room > [Code room]|
 | - | - |
-|**Screen**|<p>**The screen result when minimum one user hit answer**</p><p>![image](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/facf152c-ba10-48d5-b708-a6bc71b8b4ee)</p>|
+|**Screen**|<p>**The screen result when a round end**</p><p>![image](https://github.com/cvn-intern/Highlight-team2-project/assets/92099362/facf152c-ba10-48d5-b708-a6bc71b8b4ee)</p>|
 |**Word management**||
 ### <a name="_page1_x72.00_y464.96"></a>**Summary**
 
-When one round of the game finishes
-
-- If anyone hits the answer, the result screen will show the answer and the number of players who answer correctly.
-- If nobody hits the answer, the result screen will show a label to inform that “Nobody hit the answer :)”.
+When one round of the game finishes, the result screen will show the answer and the number of players who answer correctly.
 
 ### <a name="_page1_x72.00_y576.20"></a>**Item descriptions**
 
@@ -50,7 +47,7 @@ When one round of the game finishes
 - Item-2: Answer of the current round
 - Item-3: The number of players who answer correctly
 - Item-4: Progress bar to run time
-- Item-5: Text informs “Nobody hit the answer”
+
 
 ### <a name="_page1_x72.00_y687.45"></a>**Operations**
 
@@ -58,7 +55,7 @@ When one round of the game finishes
 - Item-2 shows the answer of the current round.
 - Item-3 shows the number of players who hit the answer correctly on total players in the room.
 - Item-4 will run when the screen is changed. When item-4 runs out, it will go to the next round.
-- Item-5 default don't show. When round finished, if nobody hits the answer, it will be showed the content "Nobody hit the answer :(".
+
 
 ## <a name="_page2_x72.00_y159.28"></a>**Error**
 
